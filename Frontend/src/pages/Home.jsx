@@ -1,7 +1,9 @@
+import Hero from "../components/Hero";
+
 function Home() {
     return (
-        <div>
-            <h1 className="text-4xl font-bold text-red-400">Welcome to the Home Page</h1>
+        <div className="flex flex-col gap-2 justify-center items-center">
+            <Hero />
         </div>
     );
 }

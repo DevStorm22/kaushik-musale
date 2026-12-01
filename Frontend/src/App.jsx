@@ -1,15 +1,13 @@
 import { createBrowserRouter, RouterProvider } from "react-router";
 import Home from "./pages/Home";
 import Header from "./components/Header";
-import './index.css'
+import "./index.css";
 
-const router = createBrowserRouter([
-  { path: "/", element: <Home /> }
-]);
+const router = createBrowserRouter([{ path: "/", element: <Home /> }]);
 
 function App() {
   return (
-    <div className="App">
+    <div className="p-1.5 flex flex-col">
       <Header />
       <RouterProvider router={router} />
     </div>
