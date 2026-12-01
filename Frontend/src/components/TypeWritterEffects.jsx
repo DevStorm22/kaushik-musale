@@ -2,10 +2,10 @@ import { useEffect, useState } from "react";
 
 function TypeWriterEffect() {
   const roles = [
-    "Cyber Security Enthusiast",
-    "Aspiring Network Engineer",
-    "Full-Stack Web Developer",
-    "Social Media Manager",
+    "Cyber Security",
+    "Network Engineering",
+    "Full-Stack Web Developement",
+    "Social Media Management",
   ];
   const [currentRoleIndex, setCurrentRoleIndex] = useState(0);
   const [text, setText] = useState("");

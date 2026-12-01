@@ -24,59 +24,59 @@ function Hero() {
             Contact Me
           </button>
         </div>
-        <div className="flex gap-3 bg-white p-2 rounded-lg">
+        <div className="flex gap-3 p-2 rounded-lg">
           {/* Social Media Links */}
           <a
             href="https://www.linkedin.com/in/kaushik-musale/"
             target="_blank"
             rel="noopener noreferrer"
           >
-            <img src={LinkedInImage} className="w-10 h-10" />
+            <img src={LinkedInImage} className="size-7" />
           </a>
           <a
             href="https://github.com/DevStorm22/"
             target="_blank"
             rel="noopener noreferrer"
           >
-            <img src={GitHubImage} className="w-10 h-10" />
+            <img src={GitHubImage} className="size-7" />
           </a>
           <a
             href="mailto:kaushikmusalework@gmail.com"
             target="_blank"
             rel="noopener noreferrer"
           >
-            <img src={EmailImage} className="w-10 h-10" />
+            <img src={EmailImage} className="size-7" />
           </a>
           <a href="tel:7499472206" target="_blank" rel="noopener noreferrer">
-            <img src={PhoneImage} className="w-10 h-10" />
+            <img src={PhoneImage} className="size-7" />
           </a>
           <a
             href="https://wa.me/7499472206"
             target="_blank"
             rel="noopener noreferrer"
           >
-            <img src={WhatsappImage} className="w-10 h-10" />
+            <img src={WhatsappImage} className="size-7" />
           </a>
           <a
             href="https://x.com/KaushikMusale/"
             target="_blank"
             rel="noopener noreferrer"
           >
-            <img src={TwitterImage} className="w-10 h-10" />
+            <img src={TwitterImage} className="size-7" />
           </a>
           <a
             href="https://www.instagram.com/devstorm_community/"
             target="_blank"
             rel="noopener noreferrer"
           >
-            <img src={InstagramImage} className="w-10 h-10" />
+            <img src={InstagramImage} className="size-7" />
           </a>
           <a
             href="https://www.facebook.com/share/1JBoT682Fb/"
             target="_blank"
             rel="noopener noreferrer"
           >
-            <img src={FacebookImage} className="w-10 h-10" />
+            <img src={FacebookImage} className="size-7" />
           </a>
         </div>
       </div>
