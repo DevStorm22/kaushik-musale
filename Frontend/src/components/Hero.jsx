@@ -1,13 +1,13 @@
 import TypeWriterEffect from "../components/TypeWritterEffects";
-import KaushikImage from "../assets/mypic.png";
-import LinkedInImage from "../assets/linkedin.png";
-import GitHubImage from "../assets/github.png";
-import TwitterImage from "../assets/twitter.png";
-import InstagramImage from "../assets/instagram.png";
-import FacebookImage from "../assets/facebook.png";
-import WhatsappImage from "../assets/whatsapp.png";
-import PhoneImage from "../assets/phone.png";
-import EmailImage from "../assets/gmail.png";
+import KaushikImage from "../assets/Others/mypic.png";
+import LinkedInImage from "../assets/Social Media/linkedin.png";
+import GitHubImage from "../assets/Social Media/github.png";
+import TwitterImage from "../assets/Social Media/twitter.png";
+import InstagramImage from "../assets/Social Media/instagram.png";
+import FacebookImage from "../assets/Social Media/facebook.png";
+import WhatsappImage from "../assets/Social Media/whatsapp.png";
+import PhoneImage from "../assets/Social Media/phone.png";
+import EmailImage from "../assets/Social Media/gmail.png";
 function Hero() {
   return (
     <div className="bg-[#084ba5] flex gap-5 p-5 m-2 w-full rounded-xl">

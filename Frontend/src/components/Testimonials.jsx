@@ -1,6 +1,6 @@
-import testimonialImage from "../assets/man.png";
-import rightArrow from "../assets/right-arrow.png";
-import leftArrow from "../assets/left-arrow.png";
+import testimonialImage from "../assets/Testimonial/man.png";
+import rightArrow from "../assets/Testimonial/right-arrow.png";
+import leftArrow from "../assets/Testimonial/left-arrow.png";
 
 const clickLeft = () => {
   var container = document.getElementById("scroll-container");
