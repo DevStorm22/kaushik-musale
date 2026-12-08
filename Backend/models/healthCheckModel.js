@@ -11,6 +11,14 @@ const healthCheckSchema = new mongoose.Schema(
             type: String,
             required: true,
         },
+        imageURL: {
+            type: String,
+            default: null,
+        },
+        imagePublicID: {
+            type: String,
+            default: null,
+        }
     }, { timestamps: true }
 );
 
