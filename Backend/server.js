@@ -1,8 +1,9 @@
 import express from "express";
 import dotenv from "dotenv";
 import cors from "cors";
-import connectDB from "./config/db.js";
+import connectMongo from "./config/mongoDB.js";
 import healthCheckRoute from "./Routes/healthCheckRoute.js";
+import connectCloudinary from "./config/cloudinary.js"
 
 dotenv.config();
 
@@ -16,7 +17,8 @@ app.get("/", (req, res) => {
   res.status(200).send("API is Running...");
 })
 
-connectDB();
+connectMongo();
+connectCloudinary();
 
 app.listen(process.env.PORT, () => {
   console.log(`Server running on port ${process.env.PORT}`);
