@@ -7,7 +7,7 @@ const router = createBrowserRouter([{ path: "/", element: <Home /> }]);
 
 function App() {
   return (
-    <div className="p-1.5 flex flex-col">
+    <div className="p-1.5 flex flex-col scroll-smooth scrollbar-hide overflow-x-hidden">
       <Header />
       <RouterProvider router={router} />
     </div>

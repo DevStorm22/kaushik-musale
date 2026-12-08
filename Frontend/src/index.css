@@ -1,2 +1,18 @@
 @import "tailwindcss";
 @import 'tailwind-scrollbar-hide/v4';
+
+/* Hide main page scrollbar */
+html,
+body {
+    overflow-y: auto;
+    scrollbar-width: none;
+    /* Firefox */
+    -ms-overflow-style: none;
+    /* IE and Edge */
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+    display: none;
+    /* Chrome, Safari */
+}
