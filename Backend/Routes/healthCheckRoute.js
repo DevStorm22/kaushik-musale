@@ -1,5 +1,5 @@
 import express from "express";
-import { deleteHealth, getAllHealth, getHealth, patchHealth, postHealth, putHealth } from "../Controllers/healthCheckController.js";
+import { deleteHealth, getAllHealth, getHealth, patchHealth, postHealth, putHealth } from "../controllers/healthCheckController.js";
 
 const router = express.Router();
 

@@ -2,7 +2,7 @@ import express from "express";
 import dotenv from "dotenv";
 import cors from "cors";
 import connectMongo from "./config/mongoDB.js";
-import healthCheckRoute from "./Routes/healthCheckRoute.js";
+import healthCheckRoute from "./routes/healthCheckRoute.js";
 import connectCloudinary from "./config/cloudinary.js"
 
 dotenv.config();
