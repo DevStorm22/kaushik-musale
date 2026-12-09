@@ -1,4 +1,4 @@
-import profileImage from "../assets/Others/mypic.png";
+import profileImage from "../assets/Devstorm/cropped_circle_image.png";
 import NavigationBar from "./NavigationBar";
 
 function Header() {
