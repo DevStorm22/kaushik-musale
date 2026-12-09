@@ -1,6 +1,5 @@
 import express from "express";
-import { deleteHealth, getAllHealth, getHealth, patchHealth, postHealth, putHealth } from "../controllers/healthCheckController.js";
-import upload from "../middlewares/multer.js";
+import { deleteHealth, getAllHealth, getHealth, patchHealth, postHealth, putHealth } from "../Controllers/healthCheckController.js";
 
 const router = express.Router();
 
@@ -8,11 +7,11 @@ router.get("/", getAllHealth);
 
 router.get("/:id", getHealth);
 
-router.post("/", upload.single("image"),  postHealth);
+router.post("/", postHealth);
 
-router.put("/:id", upload.single("image"), putHealth);
+router.put("/:id", putHealth);
 
-router.patch("/:id", upload.single("image"), patchHealth);
+router.patch("/:id", patchHealth);
 
 router.delete("/:id", deleteHealth);
 

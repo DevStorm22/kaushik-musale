@@ -3,8 +3,6 @@ import dotenv from "dotenv";
 import cors from "cors";
 import connectMongo from "./config/mongoDB.js";
 import healthCheckRoute from "./routes/healthCheckRoute.js";
-import connectCloudinary from "./config/cloudinary.js"
-
 dotenv.config();
 
 const app = express();
@@ -18,7 +16,6 @@ app.get("/", (req, res) => {
 })
 
 connectMongo();
-connectCloudinary();
 
 app.listen(process.env.PORT, () => {
   console.log(`Server running on port ${process.env.PORT}`);

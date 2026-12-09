@@ -1,0 +1,4 @@
+$kind: collection
+variables:
+  BASE_URL: ""
+  HEALTH_URL: ""

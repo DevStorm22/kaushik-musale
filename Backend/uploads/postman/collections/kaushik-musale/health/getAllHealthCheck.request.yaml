@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{HEALTH_URL}}"
+method: GET
+order: 1000

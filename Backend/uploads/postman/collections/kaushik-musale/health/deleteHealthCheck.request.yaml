@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{HEALTH_URL}}/6b18fb7fbf140d17c07663dd"
+method: DELETE
+order: 6000
