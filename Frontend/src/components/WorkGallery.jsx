@@ -21,8 +21,10 @@ function WorkGallery() {
                     </li>
                 </ul>
             </div>
-            <div className="bg-white text-[#084ba5] p-3 rounded-lg">
-                {workType === "Networking" ? "N": workType === "Cyber" ? "C" : workType === "Social" ? "S" : "D"}
+            <div className="flex flex-col bg-white text-[#084ba5] p-3 rounded-lg">
+                <div className="bg-[#084ba5] p-2 rounded-lg">
+                    <video src=""></video>
+                </div>
             </div>
         </div>
     );
