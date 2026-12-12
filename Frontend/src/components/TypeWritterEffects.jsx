@@ -35,7 +35,7 @@ function TypeWriterEffect() {
 
   return (
     <spam className="flex">
-      <p className="text-white text-underline text-4xl">
+      <p className="text-white text-underline text-3xl md:text-4xl">
         {text}
         <spam className="animate-pulse">|</spam>
       </p>
