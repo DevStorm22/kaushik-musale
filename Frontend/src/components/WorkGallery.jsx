@@ -9,10 +9,10 @@ function WorkGallery() {
     const [workType, setWorkType] = useState("Development");
     const navigate = useNavigate();
     return (
-        <div className="flex flex-col gap-3 w-full bg-[#084ba5] rounded-lg p-2 text-white">
+        <div className="flex flex-col gap-3 w-full bg-[#084ba5] rounded-lg p-2 text-white justify-center items-center">
             <h1 className="text-center font-bold text-4xl md:text-6xl">Work Gallery</h1>
-            <div className="">
-                <ul className="flex flex-wrap justify-center inline-flex gap-2 text-sm md:text-xl">
+            <div>
+                <ul className="flex flex-wrap justify-center inline-flex gap-2 text-sm md:text-xl md:mt-2">
                     <li>
                         <button onClick={() => setWorkType("Development")} className={`${workType === "Development" ? "bg-white text-[#084ba5]" : ""} rounded-lg py-4 px-2 hover:bg-white hover:text-[#084ba5]`}>Full-Stack Web Development</button>
                     </li>
