@@ -8,7 +8,9 @@ import FacebookImage from "../assets/Social Media/facebook.png";
 import WhatsappImage from "../assets/Social Media/whatsapp.png";
 import PhoneImage from "../assets/Social Media/phone.png";
 import EmailImage from "../assets/Social Media/gmail.png";
+import { useNavigate } from 'react-router';
 function Hero() {
+  const navigate = useNavigate();
   return (
     <div className="bg-[#084ba5] flex flex-col gap-2 md:gap-0 p-5 mt-2 w-full rounded-xl">
       <div className="w-full flex">
@@ -18,10 +20,10 @@ function Hero() {
           <h1 className="text-2xl md:text-5xl text-white font-bold">Kaushik Musale</h1>
           <TypeWriterEffect />
           <div className="flex flex-col md:flex-row gap-3">
-            <button className="bg-white text-[#084ba5] text-xl font-bold p-3 rounded-xl cursor-pointer">
+            <button className="bg-white text-[#084ba5] text-xl font-bold p-3 rounded-xl cursor-pointer" onClick={() => navigate("/work")}>
               View My Work
             </button>
-            <button className="border-2 border-white text-white text-xl font-bold p-3 rounded-xl cursor-pointer">
+            <button className="border-2 border-white text-white text-xl font-bold p-3 rounded-xl cursor-pointer" onClick={() => navigate("/contact")}>
               Contact Me
             </button>
           </div>
