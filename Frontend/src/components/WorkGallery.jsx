@@ -23,7 +23,7 @@ function WorkGallery() {
             </div>
             <div className="flex flex-col bg-white text-[#084ba5] p-3 rounded-lg">
                 <div className="bg-[#084ba5] p-2 rounded-lg">
-                    <video src=""></video>
+                    <img src=""></img>
                 </div>
             </div>
         </div>
