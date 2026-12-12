@@ -1,25 +1,61 @@
+
 import { useState } from "react";
-import menu from "../assets/Others/menu.png"
+import menu from "../assets/Others/menu.png";
 
 function NavigationBar() {
-    const [isOpen, setIsOpen] = useState(false);
-    return (
-        <nav>
-            <div className="flex justify-end md:hidden">
-                <button className="flex item-center justify-center" onClick={() => setIsOpen(!isOpen)} aria-label={isOpen? "Close Menu": "Open Menu"} aria={isOpen}>
-                    {isOpen? (<span className="text-3xl text-white">x</span>) : (<img src={menu} alt="Menu Icon" className="size-8"/>)}
-                </button>
-            </div>
-            <ul className={`${isOpen ? "flex" : "hidden"} flex-col items-end gap-2 rounded-lg bg-[#084ba5] p-4 text-white shadow-lg md:static md:flex md:flex-row md:w-auto md:items-center md:gap-4 md:bg-transparent md:shadow-none md:p-2 md:text-2xl`}>
-                <li><a className="block px-4 py-2 hover:text-white hover:bg-[#084ba5] rounded-lg md:px-3" href="/">Home</a></li>
-                <li><a className="block px-4 py-2 hover:text-white hover:bg-[#084ba5] rounded-lg md:px-3" href="/about">About</a></li>
-                <li><a className="block px-4 py-2 hover:text-white hover:bg-[#084ba5] rounded-lg md:px-3" href="/contact">Contact</a></li>
-                <li><a className="block px-4 py-2 hover:text-white hover:bg-[#084ba5] rounded-lg md:px-3" href="/achievements">Achievements</a></li>
-                <li><a className="block px-4 py-2 hover:text-white hover:bg-[#084ba5] rounded-lg md:px-3" href="/work">Work</a></li>
-                <li><a className="block px-4 py-2 hover:text-white hover:bg-[#084ba5] rounded-lg md:px-3" href="/devstorm">Devstorm</a></li>
-            </ul>
-        </nav>
-    );
+  const [isOpen, setIsOpen] = useState(false);
+
+  const navLinks = [
+    { name: "Home", path: "/" },
+    { name: "About", path: "/about" },
+    { name: "Contact", path: "/contact" },
+    { name: "Achievements", path: "/achievements" },
+    { name: "Work", path: "/work" },
+    { name: "Devstorm", path: "/devstorm" },
+  ];
+
+  return (
+    <nav className="flex shrink-0 flex-col items-end">
+      {/* Mobile hamburger */}
+      <button
+        type="button"
+        className="flex size-10 items-center justify-center md:hidden"
+        onClick={() => setIsOpen((previous) => !previous)}
+        aria-label={isOpen ? "Close Menu" : "Open Menu"}
+        aria-expanded={isOpen}
+      >
+        {isOpen ? (
+          <span className="text-3xl leading-none text-white">×</span>
+        ) : (
+          <img src={menu} alt="Menu" className="size-8 object-contain" />
+        )}
+      </button>
+
+      {/* Navigation links */}
+      <ul
+        className={`
+          ${isOpen ? "flex" : "hidden"}
+          flex-col items-end gap-2 p-2 text-white md:flex md:flex-row md:items-center md:text-2xl md:gap-2 md:p-0
+        `}
+      >
+        {navLinks.map((link) => (
+          <li key={link.name}>
+            <a
+              href={link.path}
+              className="
+                block rounded-lg px-4 py-2
+                transition-colors duration-200
+                hover:bg-white hover:text-[#084ba5]
+                md:p-3
+              "
+            >
+              {link.name}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  );
 }
 
 export default NavigationBar;
