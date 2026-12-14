@@ -34,12 +34,12 @@ function TypeWriterEffect() {
   }, [text, isDeleting, currentRoleIndex]);
 
   return (
-    <spam className="flex">
+    <span className="flex">
       <p className="text-white text-underline text-3xl md:text-4xl">
         {text}
-        <spam className="animate-pulse">|</spam>
+        <span className="animate-pulse">|</span>
       </p>
-    </spam>
+    </span>
   );
 }
 
