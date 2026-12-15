@@ -7,9 +7,9 @@ function NavigationBar() {
   const navLinks = [
     { name: "Home", path: "/" },
     { name: "About", path: "/about" },
+    { name: "Work", path: "/work" },
     { name: "Contact", path: "/contact" },
     { name: "Achievements", path: "/achievements" },
-    { name: "Work", path: "/work" },
     { name: "Devstorm", path: "/devstorm" },
   ];
 
