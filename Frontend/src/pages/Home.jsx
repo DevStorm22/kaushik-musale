@@ -1,6 +1,6 @@
-import Hero from "../../components/Hero.jsx";
-import Testimonials from "../../components/Testimonials.jsx";
-import WorkGallery from '../../components/WorkGallery.jsx';
+import Hero from "../components/Home Page/Hero.jsx";
+import Testimonials from "../components/Home Page/Testimonials.jsx";
+import WorkGallery from '../components/Home Page/WorkGallery.jsx';
 
 function Home() {
   return (

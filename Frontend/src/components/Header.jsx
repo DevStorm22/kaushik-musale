@@ -1,5 +1,5 @@
 
-import profileImage from "../../assets/Devstorm/cropped_circle_image.png";
+import profileImage from "../assets/Devstorm/cropped_circle_image.png";
 import NavigationBar from "./Home Page/NavigationBar.jsx";
 
 function Header() {
