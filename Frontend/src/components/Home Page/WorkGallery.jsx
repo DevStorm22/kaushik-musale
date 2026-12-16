@@ -1,8 +1,8 @@
 import { useState } from "react";
-import DevelopmentSample from "../assets/WorkGallery/Development WorkGallery/Development WorkGallery Sample.png";
-import NetworkingSample from "../assets/WorkGallery/Networking WorkGallery/Networking WorkGallery Sample.png";
-import CyberSample from "../assets/WorkGallery/Cyber WorkGallery/Cyber WorkGallery Sample.png";
-import SocialSample from "../assets/WorkGallery/Social WorkGallery/Social WorkGallery Sample.png";
+import DevelopmentSample from "../../assets/WorkGallery/Development WorkGallery/Development WorkGallery Sample.png";
+import NetworkingSample from "../../assets/WorkGallery/Networking WorkGallery/Networking WorkGallery Sample.png";
+import CyberSample from "../../assets/WorkGallery/Cyber WorkGallery/Cyber WorkGallery Sample.png";
+import SocialSample from "../../assets/WorkGallery/Social WorkGallery/Social WorkGallery Sample.png";
 import { useNavigate } from "react-router";
 
 function WorkGallery() {

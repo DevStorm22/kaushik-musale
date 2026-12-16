@@ -1,4 +1,4 @@
-import KaushikPic from "../assets/Others/mypic.png"
+import KaushikPic from "../../assets/Others/mypic.png"
 function Introduction() {
     return (
         <div className="flex bg-[#084ba5] w-full rounded-lg p-5">

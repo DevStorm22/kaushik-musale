@@ -1,5 +1,5 @@
 import { useState } from "react";
-import menu from "../assets/Others/menu.png";
+import menu from "../../assets/Others/menu.png";
 
 function NavigationBar() {
   const [isOpen, setIsOpen] = useState(false);

@@ -1,4 +1,4 @@
-import Introduction from "../components/Introduction";
+import Introduction from "../components/About Page/Introduction";
 
 function About() {
     return (
