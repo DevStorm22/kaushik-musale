@@ -245,7 +245,7 @@ function Journey() {
             <h1 className="text-2xl font-bold">
                 3. My Journeys
             </h1>
-            <div className="grid md:grid-cols-2 gap-2">
+            <div className="grid gap-2">
                 <div className="flex flex-col text-white gap-3 border-2 border-white p-3 rounded-lg items-center">
                     <h2 className="text-3xl font-bold">
                         {jouneyTypes.at(0)}
