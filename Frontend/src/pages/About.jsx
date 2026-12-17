@@ -1,4 +1,5 @@
 import AchievementsAndRecognition from "../components/About Page/AchievementsAndRecognition";
+import BeyondTechnology from "../components/About Page/BeyondTechnnology";
 import Introduction from "../components/About Page/Introduction";
 import ProfessionalProfiles from "../components/About Page/ProfessionalProfiles";
 
@@ -8,6 +9,7 @@ function About() {
             <Introduction />
             <ProfessionalProfiles />
             <AchievementsAndRecognition />
+            <BeyondTechnology />
         </div>
     );
 }
