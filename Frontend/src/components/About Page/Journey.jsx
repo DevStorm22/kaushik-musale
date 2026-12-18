@@ -1,3 +1,6 @@
+import AcademicJourney from "./AcademicJouney.jsx";
+import CyberSecurityAndNetworkingJourney from "./CyberSecurityAndNetworkingJourney.jsx";
+import ProfessionalJourney from "./ProfessionalJourney.jsx";
 function Journey() {
     const jouneyTypes = [
         "Academic Journey",
@@ -6,103 +9,6 @@ function Journey() {
         "Leadership & Activity Journey",
         "Digital Media & DevStorm Journey",
         "Personal Growth & Exploration Journey",
-    ];
-    const academicJourneys = [
-        {
-            number: 1,
-            title: "SSC",
-            specializationOrBoard: "Maharashtra State Board",
-            institution: "Patwardhan High School, Ratnagiri",
-            description: "Completed my secondary education, building a strong academic foundation while developing essential learning skills, discipline, and curiosity that shaped my educational journey.",
-            status: "Completed",
-            completionYear: 2020,
-        },
-        {
-            number: 2,
-            title: "HSC",
-            specializationOrBoard: "Science Stream",
-            institution: "Abhyankar Kulkarni Junior College, Ratnagiri",
-            description: "Completed my Higher Secondary Education in the Science stream, strengthening my foundation in scientific concepts, analytical thinking, and problem-solving while preparing for undergraduate studies in Information Technology.",
-            status: "Completed",
-            completionYear: 2022,
-        },
-        {
-            number: 3,
-            title: "Graduation",
-            specializationOrBoard: "Bachelor of Science Information Technology",
-            institution: "Gogate Jogalekar College, Ratnagiri",
-            description: "Earned my Bachelor of Science in Information Technology (B.Sc. IT), developing foundational knowledge in programming, databases, computer systems, networking, and software development.",
-            status: "Completed",
-            completionYear: 2025,
-        },
-        {
-            number: 4,
-            title: "Postgraduation",
-            specializationOrBoard: "Master of Computer Application Cyber Security",
-            institution: "D. Y. Patil University – School of Humanities & Sciences, Navi Mumbai",
-            description: "Currently pursuing a Master of Computer Applications (MCA) with a specialization in Cyber Security, expanding my understanding of information security, ethical hacking, network security, and vulnerability assessment.",
-            status: "Pursuing",
-            completionYear: 2027,
-        },
-    ];
-    const professionalJourney = [
-        {
-            number: 1,
-            title: "Programming & Development Foundations",
-            subtitle: "Exploring the World of Development",
-            description: "Started building my technical foundation through programming languages, web technologies, databases, and software development concepts. Gradually developed an interest in creating functional and user-friendly digital solutions.",
-        },
-        {
-            number: 2,
-            title: "Full Stack Development",
-            subtitle: "Exploring the MERN Stack",
-            description: "Expanded my development skills by working with MongoDB, Express.js, React.js, and Node.js. Explored frontend development, backend fundamentals, REST APIs, and database integration.",
-        },
-        {
-            number: 3,
-            title: "Professional Internship",
-            subtitle: "Associate Development Engineer - Team Facilitator",
-            description: "Gained six months of professional experience through a MERN Stack Developer internship. Contributed to website development, explored REST API integration, collaborated using GitHub, and gained exposure to real-world development workflows.",
-        },
-        {
-            number: 4,
-            title: "Independent Development",
-            subtitle: "Building My Personal Portfolio",
-            description: "Started developing my personal portfolio using React.js and Tailwind CSS, bringing together my projects, technical skills, achievements, and professional identity in one digital platform.",
-        },
-    ];
-
-    const cyberAndNetworkingJourney = [
-        {
-            number: 1,
-            title: "Computer Networking Fundamentals",
-            subtitle: "Understanding Network Infrastructure",
-            description: "Developed foundational knowledge of computer networking, including OSI and TCP/IP models, IPv4 and IPv6 addressing, subnetting, routing, switching, VLANs, and network troubleshooting.",
-        },
-        {
-            number: 2,
-            title: "Practical Networking & Configuration",
-            subtitle: "Exploring Cisco Networking",
-            description: "Practised network design, device configuration, routing, and switching using Cisco Packet Tracer. Explored network communication, connectivity testing, and troubleshooting techniques.",
-        },
-        {
-            number: 3,
-            title: "Entering Cybersecurity",
-            subtitle: "Exploring Information Security",
-            description: "Expanded my knowledge of cybersecurity concepts, ethical hacking, network security, security protocols, vulnerability assessment, and common digital threats.",
-        },
-        {
-            number: 4,
-            title: "Security Tools & Hands-on Practice",
-            subtitle: "Learning Through Practical Exploration",
-            description: "Gained practical exposure to tools such as Wireshark, Nmap, Nessus, and OpenVAS/Greenbone for network traffic analysis, reconnaissance, and vulnerability assessment in lab environments.",
-        },
-        {
-            number: 5,
-            title: "Professional Technical Training",
-            subtitle: "CEH & CCNA Training",
-            description: "Pursued Certified Ethical Hacker (CEH) and Cisco Certified Network Associate (CCNA) training to strengthen my technical understanding of ethical hacking, network infrastructure, and security practices.",
-        },
     ];
 
     const leadershipAndActivityJourney = [
@@ -250,16 +156,19 @@ function Journey() {
                     <h2 className="text-3xl font-bold">
                         {jouneyTypes.at(0)}
                     </h2>
+                    <AcademicJourney />
                 </div>
                 <div className="flex flex-col text-white gap-3 border-2 border-white p-3 rounded-lg items-center">
                     <h2 className="text-3xl font-bold">
                         {jouneyTypes.at(1)}
                     </h2>
+                    <ProfessionalJourney />
                 </div>
                 <div className="flex flex-col text-white gap-3 border-2 border-white p-3 rounded-lg items-center">
                     <h2 className="text-3xl font-bold">
                         {jouneyTypes.at(2)}
                     </h2>
+                    <CyberSecurityAndNetworkingJourney />
                 </div>
                 <div className="flex flex-col text-white gap-3 border-2 border-white p-3 rounded-lg items-center">
                     <h2 className="text-3xl font-bold">
