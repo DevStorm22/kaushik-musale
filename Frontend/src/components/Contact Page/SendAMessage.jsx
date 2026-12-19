@@ -19,8 +19,8 @@ function SendAMessage() {
                     <label htmlFor="">Message :</label>
                     <textarea name="messagebox" cols="30" placeholder="Enter your message" className="border-1 border-white rounded-lg p-2" />
                 </div>
-                <div className="flex justify-center mx-5 md:mx-10">
-                    <button className="py-3 px-10 border-1 hover:border-white cursor-pointer hover:bg-[#084ba5] hover:text-white rounded-lg font-bold bg-white text-[#084ba5]">Send</button>
+                <div className="flex justify-center">
+                    <button className="w-full py-3 px-10 border-1 hover:border-white cursor-pointer hover:bg-[#084ba5] hover:text-white rounded-lg font-bold bg-white text-[#084ba5]">Send Message</button>
                 </div>
             </form>
         </div>
