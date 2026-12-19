@@ -1,6 +1,3 @@
-
-import React from "react";
-
 import Idea from "../../assets/Devstorm/idea.png";
 import Code from "../../assets/Devstorm/computer.png";
 import Rocket from "../../assets/Devstorm/start-up.png";
@@ -53,11 +50,11 @@ const DevStormStory = () => {
             {storyMilestones.map((item) => (
               <div key={item.number} className="group relative flex gap-5 sm:gap-8">
                 <div className="relative z-10 flex shrink-0 items-start">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-full border-4 border-white shadow-md transition duration-300 group-hover:scale-110 sm:h-12 sm:w-12">
-                    <img src={item.icon} alt={`${item.title} icon`} className="h-5 w-5 object-contain brightness-0 invert sm:h-6 sm:w-6"/>
+                  <div className="flex h-10 w-10 items-center justify-center rounded-full border-4 border-white shadow-md transition duration-300 bg-[#084ba5] group-hover:scale-110 sm:h-12 sm:w-12">
+                    <img src={item.icon} alt={`${item.title} icon`} className="h-5 w-5 object-contain brightness-0 invert"/>
                   </div>
                 </div>
-                <div className="min-w-0 flex-1 rounded-2xl bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1 sm:p-7 lg:p-8">
+                <div className="min-w-0 flex-1 rounded-2xl bg-white p-5 shadow-sm transition duration-300 hover:-translate-y-1">
                   <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
                     <span className="text-sm font-bold tracking-widest text-[#084ba5]">
                       STORY / {item.number}
