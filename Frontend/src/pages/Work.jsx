@@ -1,8 +1,21 @@
 function Work() {
     return (
         <div>
-            <h1>My Work</h1>
-            <p>Here's a summary of my work experience.</p>
+            <div>
+                <div>All</div>
+                <div>Full-Stack Development</div>
+                <div>Computer Networking</div>
+                <div>Cybersecurity</div>
+                <div>Social Media</div>
+            </div>
+            <div>
+                Body
+                <div>All Projects</div>
+                <div>Full-Stack Development Projects</div>
+                <div>Networking Projects</div>
+                <div>Cybersecurity Projects</div>
+                <div>Social Media Management Projects</div>
+            </div>
         </div>
     );
 }
