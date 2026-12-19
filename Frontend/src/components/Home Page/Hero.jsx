@@ -12,7 +12,7 @@ import { useNavigate } from 'react-router';
 function Hero() {
   const navigate = useNavigate();
   return (
-    <div className="bg-[#084ba5] flex flex-col gap-2 md:gap-0 p-5 w-full rounded-xl">
+    <div className="bg-[#084ba5] flex flex-col gap-2 md:gap-0 p-5 w-full rounded-lg">
       <div className="w-full flex">
         {/* Left Side */}
         <div className="flex flex-col w-3/5 h-full rounded-xl gap-2 md:gap-5 items-start">

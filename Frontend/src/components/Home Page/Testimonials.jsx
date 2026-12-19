@@ -12,7 +12,7 @@ const clickRight = () => {
 };
 function Testimonials() {
   return (
-    <div className="flex flex-col w-full min-w-0 bg-[#084ba5] rounded-xl p-5 gap-5 text-center justify-center items-center relative">
+    <div className="flex flex-col w-full min-w-0 bg-[#084ba5] rounded-lg p-5 gap-2 text-center justify-center items-center relative">
       <h1 className="text-center text-white text-4xl md:text-6xl font-bold">Testimonials</h1>
       <div className="flex flex-row w-full md:gap-5 justify-center items-center">
         <div className="flex justify-center items-center" onClick={clickLeft}>

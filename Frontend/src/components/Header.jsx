@@ -5,7 +5,7 @@ import NavigationBar from "./Home Page/NavigationBar.jsx";
 function Header() {
   return (
     <header className="w-full">
-      <div className="flex w-full flex-col rounded-xl bg-[#084ba5] p-2">
+      <div className="flex w-full flex-col rounded-lg bg-[#084ba5] p-2">
 
         {/* Top row */}
         <div className="flex w-full items-center justify-between">
