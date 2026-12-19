@@ -5,13 +5,13 @@ import LeadershipAndActivityJourney from "./LeadershipAndActivityJourney.jsx";
 import PersonalGrowthAndExplorationJourney from "./PersonalGrowthAndExplorationJourney.jsx";
 import ProfessionalJourney from "./ProfessionalJourney.jsx";
 function Journey() {
-    const jouneyTypes = [
-        "Academic Journey",
-        "Professional Journey",
-        "Cyber security & Networking Journey",
-        "Leadership & Activity Journey",
-        "Digital Media & DevStorm Journey",
-        "Personal Growth & Exploration Journey",
+    const journeyTypes = [
+        { type: "Academic Journey", component: <AcademicJourney />},
+        { type: "Professional Journey", component: <ProfessionalJourney />},
+        { type: "Cyber security & Networking Journey", component: <CyberSecurityAndNetworkingJourney />},
+        { type: "Leadership & Activity Journey", component: <LeadershipAndActivityJourney />},
+        { type: "Digital Media & DevStorm Journey", component: <DigitalMediaAndDevstormJourney />},
+        { type: "Personal Growth & Exploration Journey", component: <PersonalGrowthAndExplorationJourney />},
     ];
 
     return (
@@ -20,42 +20,16 @@ function Journey() {
                 3. My Journeys
             </h1>
             <div className="grid gap-2">
-                <div className="flex flex-col text-white gap-3 border-2 border-white p-3 rounded-lg items-center">
-                    <h2 className="text-3xl font-bold">
-                        {jouneyTypes.at(0)}
-                    </h2>
-                    <AcademicJourney />
-                </div>
-                <div className="flex flex-col text-white gap-3 border-2 border-white p-3 rounded-lg items-center">
-                    <h2 className="text-3xl font-bold">
-                        {jouneyTypes.at(1)}
-                    </h2>
-                    <ProfessionalJourney />
-                </div>
-                <div className="flex flex-col text-white gap-3 border-2 border-white p-3 rounded-lg items-center">
-                    <h2 className="text-3xl font-bold">
-                        {jouneyTypes.at(2)}
-                    </h2>
-                    <CyberSecurityAndNetworkingJourney />
-                </div>
-                <div className="flex flex-col text-white gap-3 border-2 border-white p-3 rounded-lg items-center">
-                    <h2 className="text-3xl font-bold">
-                        {jouneyTypes.at(3)}
-                    </h2>
-                    <LeadershipAndActivityJourney />
-                </div>
-                <div className="flex flex-col text-white gap-3 border-2 border-white p-3 rounded-lg items-center">
-                    <h2 className="text-3xl font-bold">
-                        {jouneyTypes.at(4)}
-                    </h2>
-                    <DigitalMediaAndDevstormJourney />
-                </div>
-                <div className="flex flex-col text-white gap-3 border-2 border-white p-3 rounded-lg items-center">
-                    <h2 className="text-3xl font-bold">
-                        {jouneyTypes.at(5)}
-                    </h2>
-                    <PersonalGrowthAndExplorationJourney />
-                </div>
+                {
+                    journeyTypes.map((journeyType, index) => (
+                        <div className="flex flex-col text-white gap-3 border-2 border-white p-3 rounded-lg items-center">
+                            <h2 className="text-3xl font-bold">
+                                {journeyType.type}
+                            </h2>
+                            {journeyType.component}
+                        </div>
+                    ))
+                }
             </div>
         </div>
     );
