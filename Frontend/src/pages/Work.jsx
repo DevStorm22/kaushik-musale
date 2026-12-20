@@ -1,3 +1,4 @@
+import CybersecurityProject from "../components/Work Page/CybersecurityProject";
 import FullStackDevelopmentProject from "../components/Work Page/FullStackDevelopmentProject";
 import NetworkingProject from './../components/Work Page/NetworkingProject';
 
@@ -16,7 +17,7 @@ function Work() {
                 <div>All Projects</div>
                 <FullStackDevelopmentProject />
                 <NetworkingProject />
-                <div>Cybersecurity Projects</div>
+                <CybersecurityProject />
                 <div>Social Media Management Projects</div>
             </div>
         </div>
