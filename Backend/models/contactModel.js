@@ -23,4 +23,4 @@ const contactSchema = new mongoose.Schema(
 
 const contact = mongoose.model("Contact", contactSchema);
 
-export default contactSchema;
+export default contact;

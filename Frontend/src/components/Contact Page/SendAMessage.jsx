@@ -65,19 +65,19 @@ function SendAMessage() {
             <form className="flex flex-col w-full text-xl text-left gap-5" onSubmit={handleSubmit} method="post">
                 <div className="flex flex-col gap-2">
                     <label htmlFor="">Full Name :</label>
-                    <input type="text" placeholder="Enter your full name" className="border-1 border-white rounded-lg p-2" value={formData.name} onChange={handleChange} />
+                    <input type="text" name="name" placeholder="Enter your full name" className="border-1 border-white rounded-lg p-2" value={formData.name} onChange={handleChange} />
                 </div>
                 <div className="flex flex-col gap-2">
                     <label htmlFor="">Email Address :</label>
-                    <input type="email" placeholder="Enter your email address" className="border-1 border-white rounded-lg p-2" value={formData.email} onChange={handleChange} />
+                    <input type="email" name="email" placeholder="Enter your email address" className="border-1 border-white rounded-lg p-2" value={formData.email} onChange={handleChange} />
                 </div>
                 <div className="flex flex-col gap-2">
                     <label htmlFor="">Subject :</label>
-                    <input type="text" placeholder="Enter your subject" className="border-1 border-white rounded-lg p-2" value={formData.subject} onChange={handleChange} />
+                    <input type="text" name="subject" placeholder="Enter your subject" className="border-1 border-white rounded-lg p-2" value={formData.subject} onChange={handleChange} />
                 </div>
                 <div className="flex flex-col gap-2">
                     <label htmlFor="">Message :</label>
-                    <textarea name="messagebox" cols="30" placeholder="Enter your message" className="border-1 border-white rounded-lg p-2" value={formData.message} onChange={handleChange} />
+                    <textarea name="message" cols="30" placeholder="Enter your message" className="border-1 border-white rounded-lg p-2" value={formData.message} onChange={handleChange} />
                 </div>
                 {status.message && (
                     <p className={status.type === "success" ? "text-green-600" : "text-red-600"} role="status">

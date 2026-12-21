@@ -1,67 +1,67 @@
-import contactSchema from './../models/contactModel.js';
+import contact from './../models/contactModel.js';
 
 const getAllContacts = async (req, res) => {
     try {
-        const allContacts = await contactSchema.find();
+        const allContacts = await contact.find();
         res.status(200).json({ data: allContacts });
     } catch (error) {
-        res.status(500).json({ message: "Error fetching health checks" });
+        res.status(500).json({ message: "Error fetching contacts" });
     }
 }
 
 const getContact = async (req, res) => {
     try {
-        const contactData = await contactSchema.findById(req.param.id);
+        const contactData = await contact.findById(req.param.id);
         contactData ? res.status(200).json({ data: contactData }) : res.status(404).json({ message: "Contact not found" });
     } catch (error) {
-        res.status(500).json({ message: "Error fetching health checks" });
+        res.status(500).json({ message: "Error fetching contacts" });
     }
 }
 
 const postContact = async (req, res) => {
     try {
         const { name, email, subject, message } = req.body;
-        const newContact = new contactSchema({
+        const newContact = new contact({
             name,
             email,
             subject,
             message,
         });
         await newContact.save();
-        res.status(200).json({ data: newContact });
+        res.status(201).json({ data: newContact });
     } catch (error) {
-        res.status(500).json({ message: "Error fetching health checks" });
+        res.status(500).json({ message: "Error adding contact" });
     }
 }
 
 const putContact = async (req, res) => {
     try {
         const { name, email, subject, message } = req.body;
-        const updateContact = await contactSchema.findByIdAndUpdate(req.param.id, { name, email, subject, message }, { new: true });
+        const updateContact = await contact.findByIdAndUpdate(req.param.id, { name, email, subject, message }, { new: true });
         await updateContact.save();
         res.status(200).json({ data: updateContact });
     } catch (error) {
-        res.status(500).json({ message: "Error fetching health checks" });
+        res.status(500).json({ message: "Error updating contact" });
     }
 }
 
 const patchContact = async (req, res) => {
     try {
         const { name, email, subject, message } = req.body;
-        const updateContact = await contactSchema.findByIdAndUpdate(req.param.id, { name, email, subject, message }, { new: true });
+        const updateContact = await contact.findByIdAndUpdate(req.param.id, { name, email, subject, message }, { new: true });
         await updateContact.save();
         res.status(200).json({ data: updateContact });
     } catch (error) {
-        res.status(500).json({ message: "Error fetching health checks" });
+        res.status(500).json({ message: "Error updating contact" });
     }
 }
 
 const deleteContact = async (req, res) => {
     try {
-        await contactSchema.findByIdAndDelete(req.param.id);
+        await contact.findByIdAndDelete(req.param.id);
         res.status(200).json({ message: "Contact deleted" });
     } catch (error) {
-        res.status(500).json({ message: "Error fetching health checks" });
+        res.status(500).json({ message: "Error deleting contact" });
     }
 }
 
