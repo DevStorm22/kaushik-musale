@@ -3,6 +3,9 @@ Frontend/src/assets/**/**/*.mp4
 Frontend/src/assets/**/**/*.mov
 Frontend/src/assets/**/**/*.webm
 Frontend/src/assets/**/**/*.m4v
+Frontend/src/assets/**/**/*.png
+Frontend/src/assets/**/**/*.jpeg
+Frontend/src/assets/**/**/*.jpg
 
 # Dependencies
 node_modules/
