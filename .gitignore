@@ -1,8 +1,8 @@
 # Work Page Video Files
-Frontend/src/assets/Work/**/*.mp4
-Frontend/src/assets/Work/**/*.mov
-Frontend/src/assets/Work/**/*.webm
-Frontend/src/assets/Work/**/*.m4v
+Frontend/src/assets/**/**/*.mp4
+Frontend/src/assets/**/**/*.mov
+Frontend/src/assets/**/**/*.webm
+Frontend/src/assets/**/**/*.m4v
 
 # Dependencies
 node_modules/
