@@ -1,4 +1,5 @@
-import { createBrowserRouter, RouterProvider } from "react-router";
+
+import { createBrowserRouter, RouterProvider, useLocation, Outlet } from "react-router";
 import Home from "./pages/Home";
 import Header from "./components/Header";
 import "./index.css";
@@ -8,17 +9,38 @@ import Achievements from './pages/Achievements';
 import Work from './pages/Work';
 import Devstorm from './pages/Devstorm';
 import Footer from "./components/Footer";
+import KaushikMusale from "./pages/KaushikMusale";
 
-const router = createBrowserRouter([{ path: "/", element: <Home /> }, { path: "/about", element: <About /> }, { path: "/contact", element: <Contact />}, { path: "/achievements", element: <Achievements />}, { path: "/work", element: <Work />}, { path: "/devstorm", element: <Devstorm />}]);
+function Layout() {
+  const location = useLocation();
 
-function App() {
   return (
     <div className="p-1.5 flex flex-col scroll-smooth scrollbar-hide gap-2 overflow-x-hidden">
-      <Header />
-      <RouterProvider router={router} />
-      <Footer />
+      {location.pathname !== "/kaushik-musale" ? <Header /> : ""}
+      <Outlet />
+      {location.pathname !== "/kaushik-musale" ? <Footer /> : ""}
     </div>
   );
+}
+
+const router = createBrowserRouter([
+  {
+    path: "/",
+    element: <Layout />,
+    children: [
+      { index: true, element: <Home /> },
+      { path: "about", element: <About /> },
+      { path: "contact", element: <Contact /> },
+      { path: "achievements", element: <Achievements /> },
+      { path: "work", element: <Work /> },
+      { path: "devstorm", element: <Devstorm /> },
+      { path: "kaushik-musale", element: <KaushikMusale /> },
+    ],
+  },
+]);
+
+function App() {
+  return <RouterProvider router={router} />;
 }
 
 export default App;
