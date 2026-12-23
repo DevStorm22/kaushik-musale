@@ -5,39 +5,32 @@ import { Readable } from "stream";
 const getAllTestimonials = async (req, res) => {
     try {
         const testimonials = await testimonial.find();
-
         res.status(200).json({
             message: "Testimonials fetched successfully",
             data: testimonials,
         });
     } catch (error) {
         console.error("Get All Testimonials Error:", error);
-
         res.status(500).json({
             message: "Error fetching testimonials",
         });
     }
 };
-
 const getTestimonial = async (req, res) => {
     try {
         const { id } = req.params;
-
         const testimonialData = await testimonial.findById(id);
-
         if (!testimonialData) {
             return res.status(404).json({
                 message: "Testimonial not found",
             });
         }
-
         res.status(200).json({
             message: "Testimonial fetched successfully",
             data: testimonialData,
         });
     } catch (error) {
         console.error("Get Testimonial Error:", error);
-
         res.status(500).json({
             message: "Error fetching testimonial",
         });
@@ -53,10 +46,8 @@ const postTestimonial = async (req, res) => {
             designation,
             message,
         } = req.body;
-
         let photo = "";
         let photoPublicId = "";
-
         if (req.file) {
             const uploadResult = await new Promise((resolve, reject) => {
                 const uploadStream = cloudinary.v2.uploader.upload_stream(
@@ -69,14 +60,11 @@ const postTestimonial = async (req, res) => {
                         }
                     }
                 );
-
                 Readable.from(req.file.buffer).pipe(uploadStream);
             });
-
             photo = uploadResult.secure_url;
             photoPublicId = uploadResult.public_id;
         }
-
         const newTestimonial = new testimonial({
             name,
             email,
@@ -86,21 +74,43 @@ const postTestimonial = async (req, res) => {
             photo,
             photoPublicId,
         });
-
         await newTestimonial.save();
-
         res.status(201).json({
             message: "Testimonial submitted successfully!",
             data: newTestimonial,
         });
-
     } catch (error) {
         console.error("Testimonial Error:", error);
-
         res.status(500).json({
             message: "Error submitting testimonial",
         });
     }
 };
 
-export { getAllTestimonials, getTestimonial, postTestimonial };
+const deleteTestimonial = async (req, res) => {
+    try {
+        const { id } = req.params;
+        const testimonialData = await testimonial.findByIdAndDelete(id);
+        if (!testimonialData) {
+            return res.status(404).json({
+                message: "Testimonial not found",
+            });
+        }
+        if (testimonialData.photoPublicId) {
+            await cloudinary.v2.uploader.destroy(
+                testimonialData.photoPublicId
+            );
+        }
+        res.status(200).json({
+            message: "Testimonial deleted successfully",
+            data: testimonialData,
+        });
+    } catch (error) {
+        console.error("Delete Testimonial Error:", error);
+        res.status(500).json({
+            message: "Error deleting testimonial",
+        });
+    }
+};
+
+export { getAllTestimonials, getTestimonial, postTestimonial, deleteTestimonial };
