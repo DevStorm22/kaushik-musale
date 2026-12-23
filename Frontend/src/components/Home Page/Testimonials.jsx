@@ -1,6 +1,7 @@
 import testimonialImage from "../../assets/Testimonial/man.png";
 import rightArrow from "../../assets/Testimonial/right-arrow.png";
 import leftArrow from "../../assets/Testimonial/left-arrow.png";
+import { useNavigate } from "react-router";
 
 const clickLeft = () => {
   var container = document.getElementById("scroll-container");
@@ -11,6 +12,7 @@ const clickRight = () => {
   container.scrollLeft += 280;
 };
 function Testimonials() {
+  const navigate = useNavigate();
   return (
     <div className="flex flex-col w-full min-w-0 bg-[#084ba5] rounded-lg p-5 gap-2 text-center justify-center items-center relative">
       <h1 className="text-center text-white text-4xl md:text-6xl font-bold">Testimonials</h1>
@@ -27,6 +29,7 @@ function Testimonials() {
           <img src={rightArrow} alt="Right arrow" className="size-5 md:size-10" />
         </div>
       </div>
+      <button className="bg-white text-[#084ba5] text-3xl rounded-lg p-4 cursor-pointer hover:bg-[#084ba5] hover:text-white border border-2 hover:border-white" onClick={() => navigate("/testimonials")}>Leave a Testimonial</button>
     </div>
   );
 }
