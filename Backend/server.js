@@ -5,6 +5,7 @@ import connectMongo from "./config/mongoDB.js";
 import healthCheckRoute from "./Routes/healthCheckRoute.js";
 import contactRoute from "./Routes/contactRoute.js";
 import testimonialRoute from "./Routes/testimonialRoute.js";
+import connectCloudinary from "./config/cloudinary.js";
 
 dotenv.config();
 
@@ -23,7 +24,9 @@ app.get("/", (req, res) => {
 })
 
 connectMongo();
+connectCloudinary();
 
 app.listen(process.env.PORT, () => {
   console.log(`Server running on port ${process.env.PORT}`);
+  console.log("Cloudinary API Key Loaded:", Boolean(process.env.CLOUDINARY_API_KEY));
 });

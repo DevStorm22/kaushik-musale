@@ -48,12 +48,26 @@ const postTestimonial = async (req, res) => {
         } = req.body;
         let photo = "";
         let photoPublicId = "";
+        console.log("Request file received:", Boolean(req.file));
+        if (req.file) {
+            console.log("File details:", {
+                originalname: req.file.originalname,
+                mimetype: req.file.mimetype,
+                size: req.file.size,
+                bufferAvailable: Boolean(req.file.buffer),
+            });
+        }
         if (req.file) {
             const uploadResult = await new Promise((resolve, reject) => {
                 const uploadStream = cloudinary.v2.uploader.upload_stream(
                     { folder: "testimonials" },
                     (error, result) => {
                         if (error) {
+                            console.error("Cloudinary Upload Error:", error);
+                            console.error("Error properties:", Object.keys(error));
+                            console.error("HTTP Status:", error.http_code);
+                            console.error("Error message:", error.message);
+                        
                             reject(error);
                         } else {
                             resolve(result);

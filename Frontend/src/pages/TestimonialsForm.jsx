@@ -1,6 +1,7 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import uploadImage from "../assets/Others/upload.png"
 function TestimonialsForm() {
+    const fileInputRef = useRef(null);
     const [file, setFile] = useState(null);
     const [formData, setFormData] = useState({
         name: "",
@@ -34,7 +35,7 @@ function TestimonialsForm() {
                 testimonialData.append("myFile", file);
             }
             const response = await fetch(
-                "http://localhost:5000/testimonials",
+                "http://localhost:5000/testimonial",
                 {
                     method: "POST",
                     body: testimonialData,
@@ -56,6 +57,7 @@ function TestimonialsForm() {
                 message: "",
             });
             setFile(null);
+            fileInputRef.current.value = "";
         } catch (error) {
             setStatus({
                 type: "error",
@@ -72,7 +74,7 @@ function TestimonialsForm() {
                 <div className="flex flex-col gap-2">
                     <label htmlFor="photo" className="text-white">Your Photo :</label>
                     <div className="flex flex-wrap items-center gap-3">
-                        <input type="file" id="photo" accept="image/*" className="hidden" onChange={(e) => setFile(e.target.files[0] || null)} />
+                        <input type="file" id="photo" accept="image/*" className="hidden" ref={fileInputRef} onChange={(e) => setFile(e.target.files[0] || null)} />
                         <label htmlFor="photo" className="flex items-center gap-2 w-fit rounded-lg border border-white px-4 py-2 cursor-pointer hover:bg-white hover:text-blue-800 transition-all duration-300" >
                             <img src={uploadImage} className="size-5" />
                             Choose Photo
@@ -82,7 +84,11 @@ function TestimonialsForm() {
                         </span>
                     </div>
                     <div className="flex justify-center">
-                        {file && (<button onClick={upload} className="justify-center border-2 border-white w-fit p-4 rounded-lg">Upload {file.name}</button>)}
+                        {file && (
+                            <p className="text-sm text-white">
+                                Selected: {file.name}
+                            </p>
+                        )}
                     </div>
                 </div>
                 <div className="flex flex-col gap-2">
