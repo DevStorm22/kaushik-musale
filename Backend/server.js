@@ -2,8 +2,9 @@ import express from "express";
 import dotenv from "dotenv";
 import cors from "cors";
 import connectMongo from "./config/mongoDB.js";
-import healthCheckRoute from "./routes/healthCheckRoute.js";
+import healthCheckRoute from "./Routes/healthCheckRoute.js";
 import contactRoute from "./Routes/contactRoute.js";
+import testimonialRoute from "./Routes/testimonialRoute.js";
 
 dotenv.config();
 
@@ -15,6 +16,7 @@ app.use(cors({
 app.use(express.json());
 app.use("/health", healthCheckRoute);
 app.use("/contact", contactRoute);
+app.use("/testimonial", testimonialRoute);
 
 app.get("/", (req, res) => {
   res.status(200).send("API is Running...");
