@@ -4,6 +4,9 @@
 *.avi
 *.mkv
 *.webm
+*.png
+*.jpg
+*.jpeg
 
 # Dependencies
 node_modules/
