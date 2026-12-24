@@ -10,7 +10,7 @@ import Work from './pages/Work';
 import Devstorm from './pages/Devstorm';
 import Footer from "./components/Footer";
 import TestimonialsForm from './pages/TestimonialsForm';
-import AdminDashboard from "./admin/AdminDashboard";
+import AdminDashboard from "./pages/AdminDashboard";
 
 function Layout() {
   const location = useLocation();

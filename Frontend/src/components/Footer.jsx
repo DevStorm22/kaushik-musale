@@ -26,6 +26,7 @@ function Footer() {
         { icon: InstagramIcon, name: "Instagram", path: "https://www.instagram.com/devstorm_community/", },
         { icon: FacebookIcon, name: "Facebook", path: "https://www.facebook.com/share/1JBoT682Fb/", },
     ];
+    
     return (
         <div className="flex flex-col px-5 py-2 rounded-lg text-white bg-[#084ba5] gap-5 text-lg">
             <div className="flex flex-col items-center w-full gap-3">
