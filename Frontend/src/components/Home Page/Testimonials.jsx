@@ -1,4 +1,3 @@
-import testimonialImage from "../../assets/Testimonial/man.png";
 import rightArrow from "../../assets/Testimonial/right-arrow.png";
 import leftArrow from "../../assets/Testimonial/left-arrow.png";
 import { useNavigate } from "react-router";
