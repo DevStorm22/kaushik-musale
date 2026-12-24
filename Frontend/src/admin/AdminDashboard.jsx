@@ -1,4 +1,4 @@
-function KaushikMusale() {
+function AdminDashboard() {
     return (
         <div>
             This is Admin Page
@@ -6,4 +6,4 @@ function KaushikMusale() {
     );
 }
 
-export default KaushikMusale;
+export default AdminDashboard;

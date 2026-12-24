@@ -9,8 +9,8 @@ import Achievements from './pages/Achievements';
 import Work from './pages/Work';
 import Devstorm from './pages/Devstorm';
 import Footer from "./components/Footer";
-import KaushikMusale from "./pages/KaushikMusale";
 import TestimonialsForm from './pages/TestimonialsForm';
+import AdminDashboard from "./admin/AdminDashboard";
 
 function Layout() {
   const location = useLocation();
@@ -36,7 +36,7 @@ const router = createBrowserRouter([
       { path: "work", element: <Work /> },
       { path: "devstorm", element: <Devstorm /> },
       { path: "testimonials", element: <TestimonialsForm /> },
-      { path: "kaushik-musale", element: <KaushikMusale /> },
+      { path: "kaushik-musale", element: <AdminDashboard /> },
     ],
   },
 ]);
