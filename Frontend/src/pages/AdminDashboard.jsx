@@ -1,5 +1,6 @@
 import { useState } from "react";
 import Authentication from "../components/Admin Page/Authentication";
+import Topbar from "../components/Admin Page/Topbar";
 
 function AdminDashboard() {
     const [isAuthenticated, setIsAuthenticated] = useState(false);
@@ -8,7 +9,13 @@ function AdminDashboard() {
     }
     return (
         <div>
-            {isAuthenticated ? <h1>Welcome</h1> : <Authentication onLogin = {handleLogin} />}
+            {
+                isAuthenticated ? (
+                    <Topbar />
+                ) : (
+                    <Authentication onLogin={handleLogin} />
+                )
+            }
         </div>
     );
 }
