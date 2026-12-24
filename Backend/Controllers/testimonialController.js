@@ -16,6 +16,7 @@ const getAllTestimonials = async (req, res) => {
         });
     }
 };
+
 const getTestimonial = async (req, res) => {
     try {
         const { id } = req.params;
