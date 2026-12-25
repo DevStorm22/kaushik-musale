@@ -7,11 +7,14 @@ function AdminDashboard() {
     const handleLogin = (password) => {
         password === "jagadamb" ? setIsAuthenticated(true) : alert("Password Incorrect");
     }
+    const handleLogout = () => {
+        setIsAuthenticated(false);
+    }
     return (
         <div>
             {
                 isAuthenticated ? (
-                    <Topbar />
+                    <Topbar onLogout={handleLogout} />
                 ) : (
                     <Authentication onLogin={handleLogin} />
                 )
