@@ -6,39 +6,27 @@ import SocialMediaProject from "../components/Work Page/SocialMediaProject";
 import NetworkingProject from '../components/Work Page/NetworkingProject';
 
 function Work() {
-    const [optionValue, setOptionValue] = useState("A");
+    const [selected, setSelected] = useState("A");
+    const options = [
+        {title: "All Projects", value: "A", element: <AllProject />, },
+        {title: "Full Stack Development", value: "FS", element: <FullStackDevelopmentProject />, },
+        {title: "Computer Networking", value: "CN", element: <NetworkingProject />, },
+        {title: "Cyber Security", value: "CS", element: <CybersecurityProject />, },
+        {title: "Social Media Management", value: "SM", element: <SocialMediaProject />, },
+    ];
+    const selectedElement = options.find((option) => option.value === selected);
     return (
         <div className="flex flex-col gap-3">
-            <ul className="flex gap-2 bg-[#084ba5] rounded-lg p-3 text-white">
-                <li>
-                    <button onClick={() => (setOptionValue("A"))} className={`${optionValue === "A" ? "bg-white text-[#084ba5]" : ""} text-2xl p-2 hover:bg-white hover:text-[#084ba5] rounded-lg cursor-pointer`}>
-                        All Projects
-                    </button>
-                </li>
-                <li>
-                    <button onClick={() => (setOptionValue("FS"))} className={`${optionValue === "FS" ? "bg-white text-[#084ba5]" : ""} text-2xl p-2 hover:bg-white hover:text-[#084ba5] rounded-lg cursor-pointer`}>
-                        Full Stack Development
-                    </button>
-                </li>
-                <li>
-                    <button onClick={() => (setOptionValue("CN"))} className={`${optionValue === "CN" ? "bg-white text-[#084ba5]" : ""} text-2xl p-2 hover:bg-white hover:text-[#084ba5] rounded-lg cursor-pointer`}>
-                        Computer Networking
-                    </button>
-                </li>
-                <li>
-                    <button onClick={() => (setOptionValue("CS"))} className={`${optionValue === "CS" ? "bg-white text-[#084ba5]" : ""} text-2xl p-2 hover:bg-white hover:text-[#084ba5] rounded-lg cursor-pointer`}>
-                        Cyber Security
-                    </button>
-                </li>
-                <li>
-                    <button onClick={() => (setOptionValue("SM"))} className={`${optionValue === "SM" ? "bg-white text-[#084ba5]" : ""} text-2xl p-2 hover:bg-white hover:text-[#084ba5] rounded-lg cursor-pointer`}>
-                        Social Media Management
-                    </button>
-                </li>
-            </ul>
-            <div className="flex flex-col gap-3">
-                {optionValue === "FS" ? <FullStackDevelopmentProject /> : optionValue === "CN" ? <NetworkingProject /> : optionValue === "CS" ? <CybersecurityProject /> : optionValue === "SM" ? <SocialMediaProject /> : optionValue === "A" ? <AllProject /> : ""}
+            <div className="flex gap-2 bg-[#084ba5] rounded-lg p-3 text-white">
+                {options.map((option, index) => (
+                    <div key={index}>
+                        <button onClick={() => (setSelected(option.value))} className={`${selected === option.value ? "bg-white text-[#084ba5]" : ""} text-2xl p-2 hover:bg-white hover:text-[#084ba5] rounded-lg cursor-pointer`}>
+                            {option.title}
+                        </button>
+                    </div>
+                ))}
             </div>
+            {selectedElement.element}
         </div>
     );
 }
