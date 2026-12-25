@@ -1,4 +1,5 @@
 import AchievementsCard from './Statistic Card/AchievementsCard';
+import MessageCard from './Statistic Card/MessageCard';
 import ProjectCard from './Statistic Card/ProjectCard';
 import VisitorsCard from './Statistic Card/VisitorsCard';
 function StatisticCard() {
@@ -7,7 +8,7 @@ function StatisticCard() {
             <VisitorsCard />
             <ProjectCard />
             <AchievementsCard />
-            <VisitorsCard />
+            <MessageCard />
         </div>
     );
 }

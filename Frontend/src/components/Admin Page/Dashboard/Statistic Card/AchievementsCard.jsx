@@ -8,7 +8,7 @@ function AchievementsCard() {
                     <img src={Achievements} className="size-8" alt="Visitors" />
                 </div>
             </div>
-            <div className="text-3xl font-bold">10+</div>
+            <div className="text-3xl font-bold">50+</div>
             <div className="text-xl">Total achievements, awards, and recognitions added to your profile.</div>
         </div>
     );
