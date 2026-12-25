@@ -1,7 +1,9 @@
+import CharSection from "./Analytics and Quick Overview/ChartSection";
+
 function AnalyticsAndQuickOverview() {
     return (
         <div className="flex gap-3 p-3">
-            <div className="w-[60%]">Chart Section</div>
+            <CharSection />
             <div className="w-[40%]">Different Overview Types</div>
         </div>
     );
