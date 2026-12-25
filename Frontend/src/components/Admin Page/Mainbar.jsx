@@ -9,7 +9,7 @@ import Settings from './Settings';
 function Mainbar({selectedPage}) {
     const pages = { D: <Dashboard />, AN: <Analytics />, P: <Projects />, AC: <Achievements />, T: <Testimonials />, C: <Contacts />, S: <Settings />, };
     return (
-        <div className="w-[75%] bg-green-300">
+        <div className="w-[75%] flex bg-[#084ba5] rounded-lg p-5 text-white gap-2 items-center justify-between">
             {pages[selectedPage]}
         </div>
     );
