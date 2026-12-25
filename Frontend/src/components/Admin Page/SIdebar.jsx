@@ -5,9 +5,8 @@ import achievement from "../../assets/Admin/badge.png"
 import testimonial from "../../assets/Admin/review.png"
 import contact from "../../assets/Admin/contact.png"
 import setting from "../../assets/Admin/settings.png"
-import { useState } from "react"
-function Sidebar() {
-    const [selected, onSelected] = useState("D")
+
+function Sidebar({selected, onSelected}) {
     const sidebarOptions = [
         {title: "Dashboard", icon: dashboard, value: "D",},
         {title: "Analytics", icon: analysis, value: "AN",},
@@ -26,8 +25,8 @@ function Sidebar() {
             <div className="flex flex-col gap-3">
                 {
                     sidebarOptions.map((option, index) => (
-                        <button key={index} className={`flex gap-3 text-white items-center p-3 hover:bg-[#90D5FF] rounded-lg ${selected === option.value ? "bg-[#90D5FF]" : ""}`} onClick={() => (onSelected(option.value))}>
-                            <img src={option.icon} alt={option.title} className="size-8"/>
+                        <button key={index} className={`flex gap-3 text-white items-center p-3 hover:bg-[#90D5FF] rounded-lg ${selected === option.value ? "bg-[#90D5FF]" : ""}`} onClick={() => { onSelected(option.value); }}>
+                            <img src={option.icon} alt={option.title} className="size-8" />
                             <p className="text-2xl">{option.title}</p>
                         </button>
                     ))
