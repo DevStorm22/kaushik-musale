@@ -16,7 +16,7 @@ function AdminDashboard() {
         <div>
             {
                 isAuthenticated ? (
-                    <div>
+                    <div className="gap-2 flex flex-col">
                         <Topbar onLogout={handleLogout} />
                         <div className="flex gap-2">
                             <Sidebar />

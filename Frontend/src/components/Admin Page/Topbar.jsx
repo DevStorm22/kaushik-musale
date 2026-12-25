@@ -1,5 +1,5 @@
 import profileImage from "../../assets/Devstorm/cropped_circle_image.png"
-import logout from "../../assets/Others/logout.png"
+import logout from "../../assets/Admin/logout.png"
 function Topbar({onLogout}) {
     return (
         <div className="flex bg-[#084ba5] w-full rounded-lg p-5 text-white gap-2 items-center justify-between">
