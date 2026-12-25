@@ -1,5 +1,5 @@
 import SampleChart from "../../../../assets/Admin/sample chart.webp"
-function CharSection() {
+function ChartSection() {
     return (
         <div className="flex flex-col bg-white text-[#084ba5] w-[60%] p-3 gap-3 rounded-lg">
             <h1 className="text-3xl font-bold">Website Traffic</h1>
@@ -9,4 +9,4 @@ function CharSection() {
     );
 }
 
-export default CharSection;
+export default ChartSection;

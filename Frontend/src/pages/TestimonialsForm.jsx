@@ -117,7 +117,7 @@ function TestimonialsForm() {
                     </p>
                 )}
                 <div className="flex justify-center">
-                    <button type="submit" disabled={loading}>{loading ? "Submitting..." : "Submit Testimonial"}</button>
+                    <button type="submit" disabled={loading} className="border-2 hover:border-white p-3 rounded-lg cursor-pointer bg-white text-[#084ba5] hover:bg-[#084ba5] hover:text-white">{loading ? "Submitting..." : "Submit Testimonial"}</button>
                 </div>
             </form>
         </div>
