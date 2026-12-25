@@ -1,6 +1,7 @@
 import { useState } from "react";
 import Authentication from "../components/Admin Page/Authentication";
 import Topbar from "../components/Admin Page/Topbar";
+import Sidebar from './../components/Admin Page/SIdebar';
 
 function AdminDashboard() {
     const [isAuthenticated, setIsAuthenticated] = useState(false);
@@ -14,7 +15,12 @@ function AdminDashboard() {
         <div>
             {
                 isAuthenticated ? (
-                    <Topbar onLogout={handleLogout} />
+                    <div>
+                        <Topbar onLogout={handleLogout} />
+                        <div className="flex gap-2">
+                            <Sidebar />
+                        </div>
+                    </div>
                 ) : (
                     <Authentication onLogin={handleLogin} />
                 )
