@@ -5,7 +5,7 @@ import RecentActivity from './Dashboard/RecentActivity';
 
 function Dashboard() {
     return (
-        <div className="w-full flex flex-col items-stretch justify-start p-2">
+        <div className="w-full flex flex-col items-stretch justify-start p-2 gap-3">
             <DashboardHeader />
             <StatisticCard />
             <AnalyticsAndQuickOverview />
