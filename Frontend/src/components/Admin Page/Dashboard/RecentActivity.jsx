@@ -1,10 +1,14 @@
 import RecentContact from "./Recent Activity/RecentContact";
+import RecentTestimonial from "./Recent Activity/RecentTestimonial";
 
 function RecentActivity() {
     return (
-        <div className="grid grid-cols-2 gap-3 p-3">
-            <RecentContact />
-            <div>Right</div>
+        <div className="flex flex-col gap-3 p-3">
+            <h1 className="text-3xl font-bold">Recent Activities</h1>
+            <div className="grid grid-cols-2 gap-3">
+                <RecentContact />
+                <RecentTestimonial />
+            </div>
         </div>
     );
 }
