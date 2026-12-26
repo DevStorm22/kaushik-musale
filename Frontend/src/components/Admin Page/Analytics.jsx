@@ -4,6 +4,7 @@ import KeyPerformanceIndicators from './Analytics/KeyPerformanceIndicators';
 import MostViewedPages from "./Analytics/MostViewedPages";
 import RecentVisitorActivity from "./Analytics/RecentVisitorActivity";
 import TrafficSourcesAndDevices from './Analytics/TrafficSourcesAndDevices';
+import WebsiteTrafficOverview from "./Analytics/WebsiteTrafficOverview";
 
 function Analytics() {
     return (
@@ -11,6 +12,7 @@ function Analytics() {
             <AnalyticsHeader />
             <DateRangeAndFilters />
             <KeyPerformanceIndicators />
+            <WebsiteTrafficOverview />
             <TrafficSourcesAndDevices />
             <MostViewedPages />
             <RecentVisitorActivity />
