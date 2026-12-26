@@ -1,6 +1,10 @@
+import AnalyticsHeader from "./Analytics/AnalyticsHeader";
+
 function Analytics() {
     return (
-        <div>Analytics</div>
+        <div>
+            <AnalyticsHeader />
+        </div>
     );
 }
 export default Analytics;
