@@ -1,6 +1,7 @@
 import AnalyticsAndQuickOverview from "./Dashboard/AnalyticsAndQuickOverview";
 import DashboardHeader from "./Dashboard/DashboardHeader";
 import StatisticCard from "./Dashboard/StatisticCard";
+import RecentActivity from './Dashboard/RecentActivity';
 
 function Dashboard() {
     return (
@@ -8,6 +9,7 @@ function Dashboard() {
             <DashboardHeader />
             <StatisticCard />
             <AnalyticsAndQuickOverview />
+            <RecentActivity />
         </div>
     );
 }
