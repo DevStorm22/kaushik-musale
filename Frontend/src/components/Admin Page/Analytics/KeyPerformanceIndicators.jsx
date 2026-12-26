@@ -1,5 +1,6 @@
 import PageView from "./Key Performance Indicators/PageView";
 import TotalVisitors from "./Key Performance Indicators/TotalVisitors";
+import UniqueVisitor from "./Key Performance Indicators/UniqueVisitor";
 
 function KeyPerformanceIndicators() {
     return (
@@ -8,7 +9,7 @@ function KeyPerformanceIndicators() {
             <div className="bg-[#084ba5] grid grid-cols-2 gap-2 p-2 rounded-lg">
                 <TotalVisitors />
                 <PageView />
-                <TotalVisitors />
+                <UniqueVisitor />
                 <TotalVisitors />
             </div>
         </div>
