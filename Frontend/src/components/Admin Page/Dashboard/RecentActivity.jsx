@@ -1,7 +1,9 @@
+import RecentContact from "./Recent Activity/RecentContact";
+
 function RecentActivity() {
     return (
         <div className="grid grid-cols-2 gap-3 p-3">
-            <div>Left</div>
+            <RecentContact />
             <div>Right</div>
         </div>
     );
