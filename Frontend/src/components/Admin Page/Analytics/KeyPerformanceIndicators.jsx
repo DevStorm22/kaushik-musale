@@ -1,3 +1,4 @@
+import AvgSessionDuration from "./Key Performance Indicators/AvgSessionDuration";
 import PageView from "./Key Performance Indicators/PageView";
 import TotalVisitors from "./Key Performance Indicators/TotalVisitors";
 import UniqueVisitor from "./Key Performance Indicators/UniqueVisitor";
@@ -10,7 +11,7 @@ function KeyPerformanceIndicators() {
                 <TotalVisitors />
                 <PageView />
                 <UniqueVisitor />
-                <TotalVisitors />
+                <AvgSessionDuration />
             </div>
         </div>
     );
