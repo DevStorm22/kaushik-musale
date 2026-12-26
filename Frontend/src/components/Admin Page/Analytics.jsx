@@ -7,7 +7,7 @@ import TrafficSourcesAndDevices from './Analytics/TrafficSourcesAndDevices';
 
 function Analytics() {
     return (
-        <div>
+        <div className="flex flex-col w-full gap-3 p-3">
             <AnalyticsHeader />
             <DateRangeAndFilters />
             <KeyPerformanceIndicators />
