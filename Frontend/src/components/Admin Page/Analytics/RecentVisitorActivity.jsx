@@ -3,7 +3,7 @@ function RecentVisitorActivity() {
         <div className="flex flex-col p-3 gap-3 bg-white text-[#084ba5] rounded-lg">
             <h1 className="text-3xl font-bold">Recent Visitor Activity</h1>
             <div className="flex flex-col gap-2 border-[#084ba5] rounded-lg">
-            <div className="flex justify-between text-xl border-2 border-[#084ba5] p-3 rounded-lg">
+                <div className="flex justify-between text-xl border-2 border-[#084ba5] p-3 rounded-lg">
                     <h2>Home</h2>
                     <p>20 Views</p>
                 </div>
