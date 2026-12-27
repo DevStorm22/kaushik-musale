@@ -1,8 +1,8 @@
 function Totalproject() {
     return (
-        <div className="flex flex-col p-3 gap-3 bg-white text-[#084ba5] rounded-lg">
-            <h1 className="text-3xl font-bold">Project Statistics</h1>
-            <div className="grid-cols-2 gap-3"></div>
+        <div className="flex flex-col p-3 gap-3 bg-[#084ba5] text-white rounded-lg">
+            <h1 className="text-2xl">Total Projects</h1>
+            <p className="text-lg">17</p>
         </div>
     );
 }
