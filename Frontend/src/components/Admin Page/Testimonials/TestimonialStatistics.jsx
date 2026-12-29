@@ -1,3 +1,4 @@
+import ApprovedTestimonials from "./Testimonial Statistics/ApprovedTestimonials";
 import TotalTestimonials from "./Testimonial Statistics/TotalTestimonials";
 
 function TestimonialStatistics() {
@@ -6,6 +7,7 @@ function TestimonialStatistics() {
             <h1 className="text-3xl font-bold">Testimonials Statics</h1>
             <div className="grid grid-cols-2 gap-3">
                 <TotalTestimonials />
+                <ApprovedTestimonials />
             </div>
         </div>
     );
