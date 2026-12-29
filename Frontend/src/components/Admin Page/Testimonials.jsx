@@ -1,4 +1,5 @@
 import TestimonialsFilters from "./Testimonials/TestimonialFilters";
+import TestimonialListing from "./Testimonials/TestimonialListing";
 import TestimonialHeader from "./Testimonials/TestimonialsHeader";
 import TestimonialStatistics from "./Testimonials/TestimonialStatistics";
 
@@ -8,6 +9,7 @@ function Testimonials() {
             <TestimonialHeader />
             <TestimonialStatistics />
             <TestimonialsFilters />
+            <TestimonialListing />
         </div>
     );
 }
