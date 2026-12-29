@@ -22,7 +22,7 @@ function AccountAndSecurity() {
             <div className="flex flex-col gap-2">
                 <p className="text-xl font-bold">Current Password</p>
                 <div className="flex justify-between border-2 border-[#084ba5] rounded-lg p-2">
-                    <input type={viewCurrentPassword ? "text" : "password"} placeholder="Kaushik Musale" value="Kaushik Musale" />
+                    <input type={viewCurrentPassword ? "text" : "password"} placeholder="Kaushik Musale" value="Kaushik Musale" className="w-full focus:border-0 focus:outline-none focus:ring-0"/>
                     <button onClick={() => (setViewCurrentPassword(!viewCurrentPassword))} className="size-8">
                         <img src={viewCurrentPassword ? hide : view} className="cursor-pointer"/>
                     </button>
@@ -31,7 +31,7 @@ function AccountAndSecurity() {
             <div className="flex flex-col gap-2">
                 <p className="text-xl font-bold">New Password</p>
                 <div className="flex justify-between border-2 border-[#084ba5] rounded-lg p-2">
-                    <input type={viewNewPassword ? "text" : "password"} placeholder="Kaushik Musale" value="" />
+                    <input type={viewNewPassword ? "text" : "password"} placeholder="Kaushik Musale" value="" className="w-full focus:border-0 focus:outline-none focus:ring-0"/>
                     <button onClick={() => (setViewNewPassword(!viewNewPassword))} className="size-8">
                         <img src={viewNewPassword ? hide : view} className="cursor-pointer"/>
                     </button>
@@ -40,7 +40,7 @@ function AccountAndSecurity() {
             <div className="flex flex-col gap-2">
                 <p className="text-xl font-bold">Confirm New Password</p>
                 <div className="flex justify-between border-2 border-[#084ba5] rounded-lg p-2">
-                    <input type={viewConfirmPassword ? "text" : "password"} placeholder="Kaushik Musale" value="" />
+                    <input type={viewConfirmPassword ? "text" : "password"} placeholder="Kaushik Musale" className="w-full focus:border-0 focus:outline-none focus:ring-0" value="" />
                     <button onClick={() => (setViewConfirmPassword(!viewConfirmPassword))} className="size-8">
                         <img src={viewConfirmPassword ? hide : view} className="cursor-pointer"/>
                     </button>
