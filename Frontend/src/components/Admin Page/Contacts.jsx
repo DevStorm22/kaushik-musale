@@ -1,6 +1,7 @@
 import ContactsFilters from "./Contacts/ContactFilter";
 import ContactHeader from "./Contacts/ContactsHeader";
 import ContactStatistics from './Contacts/ContactStatistics';
+import MessageInbox from "./Contacts/MessageInbox";
 
 function Contacts() {
     return (
@@ -8,6 +9,7 @@ function Contacts() {
             <ContactHeader />
             <ContactStatistics />
             <ContactsFilters />
+            <MessageInbox />
         </div>
     );
 }
