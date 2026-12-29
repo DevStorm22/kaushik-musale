@@ -1,5 +1,7 @@
 import ApprovedTestimonials from "./Testimonial Statistics/ApprovedTestimonials";
 import TotalTestimonials from "./Testimonial Statistics/TotalTestimonials";
+import PendingApprovals from './Testimonial Statistics/PendingApprovals';
+import RejectedTestimonials from './Testimonial Statistics/RejectedTestimonials';
 
 function TestimonialStatistics() {
     return (
@@ -8,6 +10,8 @@ function TestimonialStatistics() {
             <div className="grid grid-cols-2 gap-3">
                 <TotalTestimonials />
                 <ApprovedTestimonials />
+                <PendingApprovals />
+                <RejectedTestimonials />
             </div>
         </div>
     );
