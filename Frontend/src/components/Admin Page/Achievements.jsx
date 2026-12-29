@@ -1,5 +1,6 @@
 import AchievementFilters from "./Achievements/AchievementFilter";
 import AchievementHeader from "./Achievements/AchievementHeader";
+import AchievementListing from "./Achievements/AchievementListing";
 import AchievementStatistics from "./Achievements/AchievementStatistics";
 
 function Achievements() {
@@ -8,6 +9,7 @@ function Achievements() {
             <AchievementHeader />
             <AchievementStatistics />
             <AchievementFilters />
+            <AchievementListing />
         </div>
     );
 }
