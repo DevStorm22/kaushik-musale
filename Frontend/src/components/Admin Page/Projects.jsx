@@ -1,6 +1,7 @@
 import ProjectFilters from "./Projects/ProjectFilters";
 import ProjectHeader from "./Projects/ProjectHeader";
 import ProjectListing from "./Projects/ProjectListing";
+import ProjectPagination from "./Projects/ProjectPagination";
 import ProjectStatistics from "./Projects/ProjectStatistics";
 
 function Projects() {
@@ -10,6 +11,7 @@ function Projects() {
             <ProjectStatistics />
             <ProjectFilters />
             <ProjectListing />
+            <ProjectPagination />
         </div>
     );
 }
