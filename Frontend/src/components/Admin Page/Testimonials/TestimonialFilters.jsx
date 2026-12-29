@@ -14,10 +14,10 @@ function TestimonialsFilters() {
                         <button onClick={() => setTestimonialType("Approved")} className={`${testimonialType === "Approved" ? "bg-[#084ba5] text-white" : ""} rounded-3xl cursor-pointer px-3 py-1 border-2 hover:border-white hover:bg-[#084ba5] hover:text-white`}>Approved</button>
                     </li>
                     <li>
-                        <button onClick={() => setTestimonialType("Pending")} className={`${testimonialType === "Pending" ? "bg-[#084ba5] text-white" : ""} rounded-3xl cursor-pointer px-3 py-1 border-2 hover:border-white hover:bg-[#084ba5] hover:text-white`}>Computer Pending</button>
+                        <button onClick={() => setTestimonialType("Pending")} className={`${testimonialType === "Pending" ? "bg-[#084ba5] text-white" : ""} rounded-3xl cursor-pointer px-3 py-1 border-2 hover:border-white hover:bg-[#084ba5] hover:text-white`}>Pending</button>
                     </li>
                     <li>
-                        <button onClick={() => setTestimonialType("Rejected")} className={`${testimonialType === "Rejected" ? "bg-[#084ba5] text-white" : ""} rounded-3xl cursor-pointer px-3 py-1 border-2 hover:border-white hover:bg-[#084ba5] hover:text-white`}>Rejected Security</button>
+                        <button onClick={() => setTestimonialType("Rejected")} className={`${testimonialType === "Rejected" ? "bg-[#084ba5] text-white" : ""} rounded-3xl cursor-pointer px-3 py-1 border-2 hover:border-white hover:bg-[#084ba5] hover:text-white`}>Rejected</button>
                     </li>
                 </ul>
             </div>
