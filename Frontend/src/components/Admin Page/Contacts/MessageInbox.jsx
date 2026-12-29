@@ -11,7 +11,7 @@ function MessageInbox() {
                 {
                     messages.map((message, index) => (
                         <div key={index} className="flex flex-col bg-[#084ba5] text-white p-3 gap-3 rounded-lg">
-                            <div className="flex gap-3 justify-start">
+                            <div className="flex gap-3 justify-between">
                                 <div className="flex flex-col w-[60%]">
                                     <div className="text-xl">
                                         <h1>{message.title}</h1>
