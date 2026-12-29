@@ -1,6 +1,7 @@
 import AchievementFilters from "./Achievements/AchievementFilter";
 import AchievementHeader from "./Achievements/AchievementHeader";
 import AchievementListing from "./Achievements/AchievementListing";
+import AchievementPagination from "./Achievements/AchievementPagination";
 import AchievementStatistics from "./Achievements/AchievementStatistics";
 
 function Achievements() {
@@ -10,6 +11,7 @@ function Achievements() {
             <AchievementStatistics />
             <AchievementFilters />
             <AchievementListing />
+            <AchievementPagination />
         </div>
     );
 }
