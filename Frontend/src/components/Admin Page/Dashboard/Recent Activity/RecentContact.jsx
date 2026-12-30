@@ -1,7 +1,7 @@
-import Contact from "../../../../assets/Admin/message.png";
+import Contact from "../../../../assets/Admin/email.png";
 function RecentContact() {
     return (
-        <div className="flex flex-col w-full bg-white p-3 rounded-lg gap-5 text-[#084ba5]">
+        <div className="flex flex-col w-full p-3 rounded-lg gap-5 bg-[#084ba5] text-white">
             <h1 className="text-xl font-bold">Recent Contacts</h1>
             <div className="flex flex-col">
                 <img src={Contact} className="size-5" />
