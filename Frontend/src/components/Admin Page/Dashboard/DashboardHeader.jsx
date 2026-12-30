@@ -23,9 +23,9 @@ function DashboardHeader() {
         year: "numeric"
     });
     return (
-        <div className="w-full flex flex-col gap-4 sm:flex-row sm:justify-between sm:items-center">
+        <div className="flex p-3 justify-between gap-3 bg-white text-[#084ba5] rounded-lg">
             <div className="flex flex-col gap-2 flex-1 min-w-0">
-                <h1 className="text-lg font-bold text-white sm:text-2xl lg:text-4xl">
+                <h1 className="text-lg font-bold sm:text-2xl lg:text-4xl">
                     Dashboard Overview
                 </h1>
                 <h2 className="text-sm sm:text-base lg:text-xl">
