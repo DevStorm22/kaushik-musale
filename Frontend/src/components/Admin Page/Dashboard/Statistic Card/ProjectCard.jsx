@@ -1,7 +1,7 @@
-import Projects from "../../../../assets/Admin/projects.png";
+import Projects from "../../../../assets/Admin/project.png";
 function ProjectCard() {
     return (
-        <div className="flex flex-col gap-2 bg-white text-[#084ba5] p-3 rounded-lg">
+        <div className="flex flex-col gap-2 text-white bg-[#084ba5] p-3 rounded-lg">
             <div className="flex justify-between">
                 <div className="text-lg">Total Projects</div>
                 <div>

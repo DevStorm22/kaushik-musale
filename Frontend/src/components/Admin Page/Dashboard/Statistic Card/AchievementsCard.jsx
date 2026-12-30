@@ -1,7 +1,7 @@
-import Achievements from "../../../../assets/Admin/achieve.png";
+import Achievements from "../../../../assets/Admin/badge.png";
 function AchievementsCard() {
     return (
-        <div className="flex flex-col gap-2 bg-white text-[#084ba5] p-3 rounded-lg">
+        <div className="flex flex-col gap-2 text-white bg-[#084ba5] p-3 rounded-lg">
             <div className="flex justify-between">
                 <div className="text-lg">Achievements</div>
                 <div>
