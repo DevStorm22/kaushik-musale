@@ -20,12 +20,16 @@ const getContact = async (req, res) => {
 
 const postContact = async (req, res) => {
     try {
-        const { name, email, subject, message } = req.body;
+        const { name, email, subject, message, status, isRead, repliedAt, repliedMessage } = req.body;
         const newContact = new contact({
             name,
             email,
             subject,
             message,
+            status,
+            isRead,
+            repliedAt,
+            repliedMessage,
         });
         await newContact.save();
         res.status(201).json({ data: newContact });
@@ -36,7 +40,7 @@ const postContact = async (req, res) => {
 
 const putContact = async (req, res) => {
     try {
-        const { name, email, subject, message } = req.body;
+        const { name, email, subject, message, status, isRead, repliedAt, repliedMessage } = req.body;
         const updateContact = await contact.findByIdAndUpdate(req.param.id, { name, email, subject, message }, { new: true });
         await updateContact.save();
         res.status(200).json({ data: updateContact });
@@ -47,8 +51,8 @@ const putContact = async (req, res) => {
 
 const patchContact = async (req, res) => {
     try {
-        const { name, email, subject, message } = req.body;
-        const updateContact = await contact.findByIdAndUpdate(req.param.id, { name, email, subject, message }, { new: true });
+        const { name, email, subject, message, status, isRead, repliedAt, repliedMessage } = req.body;
+        const updateContact = await contact.findByIdAndUpdate(req.param.id, { name, email, subject, message, status, isRead, repliedAt, repliedMessage }, { new: true });
         await updateContact.save();
         res.status(200).json({ data: updateContact });
     } catch (error) {
@@ -65,4 +69,4 @@ const deleteContact = async (req, res) => {
     }
 }
 
-export {getAllContacts, getContact, postContact, putContact, patchContact, deleteContact}
+export { getAllContacts, getContact, postContact, putContact, patchContact, deleteContact };
