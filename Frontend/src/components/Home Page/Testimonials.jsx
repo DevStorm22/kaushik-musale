@@ -2,7 +2,7 @@ import rightArrow from "../../assets/Testimonial/right-arrow.png";
 import leftArrow from "../../assets/Testimonial/left-arrow.png";
 import { useNavigate } from "react-router";
 import { useEffect } from "react";
-import getTestimonials from "../../services/TestimonialService";
+import { getTestimonials } from "../../services/TestimonialService";
 import { useState } from "react";
 
 const clickLeft = () => {
