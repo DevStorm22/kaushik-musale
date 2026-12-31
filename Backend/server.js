@@ -2,10 +2,11 @@ import express from "express";
 import dotenv from "dotenv";
 import cors from "cors";
 import connectMongo from "./config/mongoDB.js";
+import connectCloudinary from "./config/cloudinary.js";
 import healthCheckRoute from "./Routes/healthCheckRoute.js";
 import contactRoute from "./Routes/contactRoute.js";
 import testimonialRoute from "./Routes/testimonialRoute.js";
-import connectCloudinary from "./config/cloudinary.js";
+import projectRoute from "./Routes/projectRoute.js";
 
 dotenv.config();
 
@@ -18,6 +19,7 @@ app.use(express.json());
 app.use("/health", healthCheckRoute);
 app.use("/contact", contactRoute);
 app.use("/testimonial", testimonialRoute);
+app.use("/project", projectRoute);
 
 app.get("/", (req, res) => {
   res.status(200).send("API is Running...");
