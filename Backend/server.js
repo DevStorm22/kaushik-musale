@@ -7,6 +7,7 @@ import healthCheckRoute from "./Routes/healthCheckRoute.js";
 import contactRoute from "./Routes/contactRoute.js";
 import testimonialRoute from "./Routes/testimonialRoute.js";
 import projectRoute from "./Routes/projectRoute.js";
+import achievementRoute from "./Routes/achievementRoute.js";
 
 dotenv.config();
 
@@ -20,6 +21,7 @@ app.use("/health", healthCheckRoute);
 app.use("/contact", contactRoute);
 app.use("/testimonial", testimonialRoute);
 app.use("/project", projectRoute);
+app.use("/achievement", achievementRoute);
 
 app.get("/", (req, res) => {
   res.status(200).send("API is Running...");
