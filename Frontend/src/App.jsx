@@ -1,4 +1,3 @@
-
 import { createBrowserRouter, RouterProvider, useLocation, Outlet } from "react-router";
 import Home from "./pages/Home";
 import Header from "./components/Header";
