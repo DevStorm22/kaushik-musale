@@ -51,7 +51,6 @@ const patchHealth = async (req, res) => {
     try {
         const updatedHealth = await healthCheck.findByIdAndUpdate(req.params.id, req.body, { new: true })
         await updatedHealth.save();
-
         res.status(200).json({ data: updatedHealth })
     } catch (error) {
         res.status(500).json({ message: "Error updating health check" })
@@ -61,7 +60,6 @@ const patchHealth = async (req, res) => {
 const deleteHealth = async (req, res) => {
     try {
         await healthCheck.findByIdAndDelete(req.params.id);
-
         res.status(200).json({ message: "Health check deleted" })
     } catch (error) {
         res.status(500).json({ message: "Error deleting health check" })

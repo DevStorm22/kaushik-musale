@@ -64,6 +64,6 @@ const projectSchema = new mongoose.Schema(
     },
 );
 
-const project = mongoose.model("Projects", projectSchema);
+const projects = mongoose.model("Projects", projectSchema);
 
-export default project;
+export default projects;
