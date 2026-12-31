@@ -46,5 +46,5 @@ const achievementSchema = new mongoose.Schema(
     },
 );
 
-const achievement = new mongoose.model("Achievements", achievementSchema);
-export default achievement;
+const achievements = new mongoose.model("Achievements", achievementSchema);
+export default achievements;
