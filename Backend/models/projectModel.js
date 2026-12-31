@@ -4,46 +4,41 @@ const projectSchema = new mongoose.Schema(
     {
         title: {
             type: String,
-            require: true,
+            required: true,
             unique: true,
         },
         slug: {
             type: String,
-            require: true,
+            required: true,
             unique: true,
         },
         category: {
             type: String,
-            require: true,
+            required: true,
         },
         shortDescription: {
             type: String,
-            require: true,
-            unique: true,
+            required: true,
         },
         description: {
             type: String,
-            require: true,
-            unique: true,
+            required: true,
         },
         thumbnail: {
             type: String,
-            require: true,
-            unique: true,
+            required: true,
         },
         thumbnailPublicId: {
             type: String,
-            require: true,
-            unique: true,
+            required: true,
         },
         media: {
             type: Array,
-            require: true,
-            unique: true,
+            required: true,
         },
         technologies: {
             type: Array,
-            require: true,
+            required: true,
         },
         projectURL: {
             type: String,
@@ -53,11 +48,11 @@ const projectSchema = new mongoose.Schema(
         }, 
         status: {
             type: String,
-            require: true,
+            required: true,
         },
         featured: {
             type: Boolean,
-            require: true,
+            required: true,
         },
     }, {
         timestamps: true,
