@@ -35,6 +35,6 @@ const contactSchema = new mongoose.Schema(
     }, { timestamps: true }
 )
 
-const contact = mongoose.model("Contact", contactSchema);
+const contacts = mongoose.model("Contact", contactSchema);
 
-export default contact;
+export default contacts;
