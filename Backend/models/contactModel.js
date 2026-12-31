@@ -1,4 +1,4 @@
-import mongoose, { Schema } from "mongoose";
+import mongoose from "mongoose";
 
 const contactSchema = new mongoose.Schema(
     {
@@ -17,6 +17,20 @@ const contactSchema = new mongoose.Schema(
         message: {
             type: String,
             required: true,
+        },
+        status: {
+            type: String,
+            required: true,
+        },
+        isRead: {
+            type: Boolean,
+            required: true,
+        },
+        repliedAt: {
+            type: Date,
+        },
+        repliedMessage: {
+            type: String,
         },
     }, { timestamps: true }
 )
