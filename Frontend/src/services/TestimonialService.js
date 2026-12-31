@@ -1,9 +1,13 @@
-async function getTestimonials () {
-    const response = await fetch(API_URL);
-    if (!response.ok) {
-        throw new Error("Unable to fetch testimonials")
+import API from "./API";
+
+const getTestimonials = async () => {
+    try {
+        const response = await API.get("/testimonial");
+        return response.data;
+    } catch (error) {
+        console.log("Error: ", error);
+        throw error;
     }
-    return await response.json();
 };
 
-export default getTestimonials;
+export { getTestimonials };
