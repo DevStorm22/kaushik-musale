@@ -13,6 +13,6 @@ router.put("/:id", putProject);
 
 router.patch("/:id", patchProject);
 
-router.delete(":/id", deleteProject);
+router.delete("/:id", deleteProject);
 
 export default router;
