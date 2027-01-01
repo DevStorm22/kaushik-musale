@@ -9,7 +9,7 @@ const postVisitor = async (req, res) => {
         if (typeof eventId !== "string" || typeof visitorId !== "string" || typeof sessionId !== "string" || typeof pagePath !== "string") {
             return res.status(400).json({ message: "Invalid data types" });
         }
-        if (pagePath.startsWith("/") || pagePath.startsWith("//")) {
+        if (typeof pagePath !== "string" || !/^\/(?!\/)[a-zA-Z0-9/_-]*$/.test(pagePath)) {
             return res.status(400).json({ message: "Invalid page path" });
         }
         if (pagePath.startsWith("/admin") || pagePath.startsWith("/admin/")) {
