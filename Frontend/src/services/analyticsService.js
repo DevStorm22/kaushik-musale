@@ -10,9 +10,11 @@ const getAnalytics = async () => {
     }
 };
 
-const getTrafficAnalytics = async () => {
+const getTrafficAnalytics = async (range) => {
     try {
-        const response = await API.get("/admin/dashboard/statistics/analytics/traffic");
+        const response = await API.get("/admin/dashboard/statistics/analytics/traffic", 
+            { params: { range } }
+        );
         return response.data;
     } catch (error) {
         console.error("Error fetching traffic analytics:", error);

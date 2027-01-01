@@ -1,10 +1,11 @@
 import { useEffect, useState } from "react";
 import SampleChart from "../../../assets/Admin/sample chart.webp";
-import { getAnalytics } from "../../../services/analyticsService";
+import { getAnalytics, getTrafficAnalytics } from "../../../services/analyticsService";
 function WebsiteTrafficOverview({dateRange}) {
     const [analytics, setAnalytics] = useState(null);
     const [loading, setLoading] = useState(true);
     const [error, setError] = useState(null);
+    const [trafficData, setTrafficData] = useState([]);
 
     useEffect(() => {
         const gettingAnalytics = async () => {
@@ -12,7 +13,6 @@ function WebsiteTrafficOverview({dateRange}) {
                 const response = await getAnalytics();
                 setAnalytics(response.data);
                 console.log(response.data);
-                
                 setLoading(false);
             } catch (error) {
                 setError(error);
@@ -22,6 +22,22 @@ function WebsiteTrafficOverview({dateRange}) {
         };
         gettingAnalytics();
     }, []);
+
+    useEffect(() => {
+        const gettingTrafficAnalytics = async () => {
+            try {
+                const trafficAnalytics = await getTrafficAnalytics(dateRange);
+                setTrafficData(trafficAnalytics.data.traffic);
+                console.log(trafficData);
+                setLoading(false);
+            } catch (error) {
+                setError(error);
+            } finally {
+                setLoading(false);
+            }
+        };
+        gettingTrafficAnalytics();
+    }, [dateRange]);
     return (
         <div className="flex flex-col p-3 gap-3 bg-white text-[#084ba5] rounded-lg">
             <h1 className="text-3xl font-bold">Website Traffic Overview</h1>
