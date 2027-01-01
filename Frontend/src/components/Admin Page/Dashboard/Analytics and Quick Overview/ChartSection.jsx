@@ -43,15 +43,17 @@ function ChartSection() {
         <div className="flex flex-col bg-[#084ba5] text-white w-[60%] p-3 gap-3 rounded-lg">
             <h1 className="text-3xl font-bold">Website Traffic</h1>
             <h2 className="text-xl">Visitors activity - 7 days</h2>
-            {loading ? (
-                <p>Loading...</p>
-            ) : error ? (
-                <p>Error: {error.message}</p>
-            ) : (
-                <div className="flex flex-col gap-3 bg-white p-3 rounded-lg">
-                    <TrafficLineChart trafficData={trafficData} dateRange="7" />
-                </div>
-            )}
+            {
+                loading ? (
+                    <p>Loading...</p>
+                ) : error ? (
+                    <p>Error: {error.message}</p>
+                ) : (
+                    <div className="flex flex-col gap-3 bg-white p-3 rounded-lg">
+                        <TrafficLineChart trafficData={trafficData} dateRange="7" />
+                    </div>
+                )
+            }
         </div>
     );
 }
