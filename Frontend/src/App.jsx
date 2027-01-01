@@ -10,12 +10,14 @@ import Devstorm from './pages/Devstorm';
 import Footer from "./components/Footer";
 import TestimonialsForm from './pages/TestimonialsForm';
 import AdminDashboard from "./pages/AdminDashboard";
+import VisitorTracker from './components/Admin Page/Dashboard/VisitorTracker';
 
 function Layout() {
   const location = useLocation();
 
   return (
     <div className="p-1.5 flex flex-col scroll-smooth scrollbar-hide gap-2 overflow-x-hidden">
+      <VisitorTracker />
       {location.pathname !== "/kaushik-musale" ? <Header /> : ""}
       <Outlet />
       {location.pathname !== "/kaushik-musale" ? <Footer /> : ""}
