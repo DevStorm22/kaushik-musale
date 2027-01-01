@@ -12,7 +12,7 @@ const postVisitor = async (req, res) => {
         if (pagePath.startsWith("/") || pagePath.startsWith("//")) {
             return res.status(400).json({ message: "Invalid page path" });
         }
-        if (pagePath.startsWith("/admin") || pagePath.startsWith("/admin/")) {
+        if (pagePath.startsWith("/kaushik-musale") || pagePath.startsWith("/kaushik-musale/")) {
             return res.status(200).json({ message: "Admin page views are not tracked" });
         }
         if (eventId.length > 100 || visitorId.length > 100 || sessionId.length > 100 || pagePath.length > 500) {

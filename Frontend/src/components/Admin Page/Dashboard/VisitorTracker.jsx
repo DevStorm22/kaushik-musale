@@ -23,7 +23,7 @@ function visitorTracker() {
 
         lastTackerKey.current = location.key;
 
-        if (location.pathname === "/admin" || location.pathname.startsWith("/admin/")) {
+        if (location.pathname === "/kaushik-musale" || location.pathname.startsWith("/kaushik-musale/")) {
             return;
         }
 
