@@ -1,4 +1,4 @@
-import visitors from '../models/visitors.js';
+import visitors from '../models/visitorModel.js';
 
 const postVisitor = async (req, res) => {
     try {
