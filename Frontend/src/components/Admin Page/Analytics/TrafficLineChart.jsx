@@ -1,7 +1,7 @@
 
 import Chart from "react-apexcharts";
 
-function TrafficLineChart({ trafficData = [] }) {
+function TrafficLineChart({ trafficData = [], dateRange }) {
 
     // Extract dates for the X-axis
     const categories = trafficData.map((item) => item.date);
@@ -43,7 +43,15 @@ function TrafficLineChart({ trafficData = [] }) {
         xaxis: {
             categories,
             title: {
-                text: "Date"
+                text: `Website Traffic - ${
+                    dateRange === "1"
+                        ? "Today"
+                        : dateRange === "7"
+                        ? "Last 7 Days"
+                        : dateRange === "30"
+                        ? "Last 30 Days"
+                        : "This Year"
+                }`
             },
             labels: {
                 rotate: -45

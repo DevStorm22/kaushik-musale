@@ -1,5 +1,4 @@
 import { useEffect, useState } from "react";
-import SampleChart from "../../../assets/Admin/sample chart.webp";
 import { getAnalytics, getTrafficAnalytics } from "../../../services/analyticsService";
 import TrafficLineChart from "./TrafficLineChart";
 function WebsiteTrafficOverview({dateRange}) {
@@ -13,7 +12,7 @@ function WebsiteTrafficOverview({dateRange}) {
             try {
                 const response = await getAnalytics();
                 setAnalytics(response.data);
-                console.log(response.data);
+                console.log(analytics);
                 setLoading(false);
             } catch (error) {
                 setError(error);
@@ -49,7 +48,7 @@ function WebsiteTrafficOverview({dateRange}) {
             <div className="flex flex-col gap-3">
                 <h1 className="text-4xl font-bold">{loading ? "Loading..." : error ? error.message : analytics?.todaysVisitors ?? 0}</h1>
                 <p className="text-xl">Visitor activity over the selected period</p>
-                <TrafficLineChart trafficData={trafficData} />
+                <TrafficLineChart trafficData={trafficData} dateRange={dateRange} />
             </div>
         </div>
     );
