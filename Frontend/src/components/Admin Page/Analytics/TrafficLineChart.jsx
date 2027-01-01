@@ -44,13 +44,7 @@ function TrafficLineChart({ trafficData = [], dateRange }) {
             categories,
             title: {
                 text: `Website Traffic - ${
-                    dateRange === "1"
-                        ? "Today"
-                        : dateRange === "7"
-                        ? "Last 7 Days"
-                        : dateRange === "30"
-                        ? "Last 30 Days"
-                        : "This Year"
+                    dateRange === "today" ? "Today" : dateRange === "7" ? "Last 7 Days" : dateRange === "30" ? "Last 30 Days" : "This Year"
                 }`
             },
             labels: {
