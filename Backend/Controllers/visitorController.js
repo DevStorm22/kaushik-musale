@@ -1,6 +1,6 @@
 import visitors from '../models/visitors.js';
 
-const trackVisitor = async (req, res) => {
+const postVisitor = async (req, res) => {
     try {
         const { eventId, visitorId, sessionId, pagePath, } = req.body;
         if (!eventId || !visitorId || !sessionId || !pagePath) {
@@ -31,4 +31,4 @@ const trackVisitor = async (req, res) => {
     }
 };
 
-export { trackVisitor };
+export { postVisitor };
