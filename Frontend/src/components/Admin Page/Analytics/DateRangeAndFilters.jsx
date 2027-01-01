@@ -1,12 +1,30 @@
+import { useState } from "react";
+
 function DateRangeAndFilters() {
+    const [selectedDateRange, setSelectedDateRange] = useState("today");
+    const dateRages = [
+        { label: "Today", value: "today" },
+        { label: "7 days", value: "7days" },
+        { label: "30 days", value: "30days" },
+        { label: "This year", value: "thisYear" },
+    ]
     return (
         <div className="flex flex-col p-3 gap-3 bg-white text-[#084ba5] rounded-lg">
             <h1 className="text-3xl font-bold">Date Range & Filters</h1>
             <div className="flex gap-5">
-                <button className="bg-[#084ba5] text-white border-2 px-3 py-2 rounded-3xl hover:bg-white hover:text-[#084ba5] cursor-pointer">Today</button>
-                <button className="bg-[#084ba5] text-white border-2 px-3 py-2 rounded-3xl hover:bg-white hover:text-[#084ba5] cursor-pointer">7 days</button>
-                <button className="bg-[#084ba5] text-white border-2 px-3 py-2 rounded-3xl hover:bg-white hover:text-[#084ba5] cursor-pointer">30 days</button>
-                <button className="bg-[#084ba5] text-white border-2 px-3 py-2 rounded-3xl hover:bg-white hover:text-[#084ba5] cursor-pointer">This year</button>
+                {dateRages.map((range) => (
+                    <button
+                        key={range.value}
+                        className={`border-2 px-3 py-2 rounded-3xl cursor-pointer ${
+                            selectedDateRange === range.value
+                                ? "text-[#084ba5] bg-white"
+                                : "text-white bg-[#084ba5] hover:bg-[#084ba5] hover:text-white"
+                        }`}
+                        onClick={() => setSelectedDateRange(range.value)}
+                    >
+                        {range.label}
+                    </button>
+                ))}
             </div>
         </div>
     );
