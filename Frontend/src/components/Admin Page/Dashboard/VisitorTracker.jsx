@@ -31,7 +31,7 @@ function visitorTracker() {
         const sessionId = getOrCreateVisitorId(sessionStorage, "sessionId", "session");
         const eventId = `event${crypto.randomUUID()}`;
 
-        const eventData = { eventId, visitorId, sessionId, path: location.pathname, };
+        const eventData = { eventId, visitorId, sessionId, pagePath: location.pathname, };
 
         trackPageView(eventData).catch((error) => {
             console.log("Error: ", error);
