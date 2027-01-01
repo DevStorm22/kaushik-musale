@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import SampleChart from "../../../assets/Admin/sample chart.webp";
 import { getAnalytics } from "../../../services/analyticsService";
-function WebsiteTrafficOverview() {
+function WebsiteTrafficOverview({dateRange}) {
     const [analytics, setAnalytics] = useState(null);
     const [loading, setLoading] = useState(true);
     const [error, setError] = useState(null);
