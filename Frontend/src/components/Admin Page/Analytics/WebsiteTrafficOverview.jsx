@@ -11,6 +11,8 @@ function WebsiteTrafficOverview() {
             try {
                 const response = await getAnalytics();
                 setAnalytics(response.data);
+                console.log(response.data);
+                
                 setLoading(false);
             } catch (error) {
                 setError(error);
@@ -28,7 +30,7 @@ function WebsiteTrafficOverview() {
                 <div className="flex px-2 py-1 text-white bg-[#084ba5] rounded-2xl">Line Chart</div>
             </div>
             <div className="flex flex-col gap-3">
-                <h1 className="text-4xl font-bold">{loading ? "Loading..." : error ? error.message : analytics?.totalVisitors ?? 0}</h1>
+                <h1 className="text-4xl font-bold">{loading ? "Loading..." : error ? error.message : analytics?.todaysVisitors ?? 0}</h1>
                 <p className="text-xl">Visitor activity over the selected period</p>
                 <img src={SampleChart} alt="Sample Chart" className="w-320 h-180" />
             </div>
